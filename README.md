@@ -86,6 +86,15 @@ python -m eval.run --rel 1.5                    # Elip head-to-head
 python -m eval.run --rel 1.5 --h2h 0 --sim 12   # randomized simulation
 ```
 
+Tests (38, about 2 seconds, no LLM calls):
+
+```
+pip install pytest
+python -m pytest
+```
+
+They check the core claims on small hand-built cases (a stated requirement can't be outweighed, an unstated dealbreaker gets learned, one coincidence doesn't become a rule), the plumbing with the LLM faked, and that the headline numbers above still come out of the committed data.
+
 New LLM calls (e.g. after adding jobs) go through the `claude` CLI; see `matcher/llm.py`.
 
 ## What's where
@@ -99,4 +108,5 @@ New LLM calls (e.g. after adding jobs) go through the `claude` CLI; see `matcher
 | `eval/personas.json` | The three personas, stated and hidden |
 | `data/` | The 90 listings, job scores, judge labels, Elip's picks per round |
 | `results/` | Output of every run |
+| `tests/` | Model, plumbing and headline-result tests |
 | `page/index.html` | One-page visual report |
