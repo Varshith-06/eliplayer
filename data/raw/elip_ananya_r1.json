@@ -1,0 +1,257 @@
+[
+ {
+  "company": "Motorola Solutions",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "GenAI & Machine Learning Intern",
+  "description": "Builds GenAI and machine learning prototypes at a company that builds and connects technologies to help protect people, property and places. Designs and tests autonomous agents, processes datasets, and integrates AI solutions using Python, OpenAI API, and LangChain. Applies Pandas and NumPy to data analysis and visualization.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Build autonomous agents with your Python and ML skills.",
+  "duties": [
+   "Build and test autonomous AI agents",
+   "Prototype GenAI and ML applications",
+   "Evaluate emerging AI tools and protocols"
+  ],
+  "screens": [],
+  "perks": [],
+  "skills": [
+   "Machine Learning",
+   "Python",
+   "Data Analysis",
+   "OpenAI API"
+  ]
+ },
+ {
+  "company": "State Street",
+  "location": "Bengaluru",
+  "elip_fit": "Worth a look",
+  "title": "Technology Early Career Entry Program",
+  "description": "Builds technology solutions at a financial services company. Develops automation, AI/ML models, intelligent agents and chatbots, and supports AI/MLOps pipelines, cybersecurity engineering and cloud-based applications using Python, SQL and RAG. Applies Git and AWS or Azure to integrate and test solutions.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "RAG and Python support AI solutions in finance.",
+  "duties": [
+   "Develop applications using SDLC methods",
+   "Support technology and digital transformation",
+   "Work with cloud and AI technologies"
+  ],
+  "screens": [
+   "Attention to detail",
+   "Coding and application development",
+   "Understanding of SDLC methodologies"
+  ],
+  "perks": [
+   "Individual mentors and development programs",
+   "Collaborative global technology environment"
+  ],
+  "skills": [
+   "RAG",
+   "Python",
+   "AWS",
+   "SQL"
+  ]
+ },
+ {
+  "company": "PeoplePlus (metrum.zohorecruit.in)",
+  "location": "Bengaluru",
+  "elip_fit": "Fair fit",
+  "title": "Internship - AI Engineering",
+  "description": "AI engineering intern at a company building Agentic AI products and solutions for enterprise customers. Builds AI agents and LLM applications, develops tool use and multi-agent workflows, and evaluates AI systems using Python. Works with Kubernetes, GPUs, Linux and containers on AI infrastructure and benchmarking.",
+  "pay": "?50k a month",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Agent workflows and evaluation draw on your Python skills.",
+  "duties": [
+   "Build AI agents and LLM applications",
+   "Develop tool and multi-agent workflows",
+   "Evaluate AI systems and workloads"
+  ],
+  "screens": [
+   "Final-year or pre-final-year student",
+   "Strong Python fundamentals",
+   "Available full-time onsite for three months",
+   "(nice) Linux, containers, Kubernetes or GPUs",
+   "(nice) Projects, GitHub, Kaggle or hackathon work"
+  ],
+  "perks": [
+   "INR 50,000 monthly stipend",
+   "Mentorship from senior engineers",
+   "Internship certificate on completion"
+  ],
+  "skills": [
+   "Python",
+   "Kubernetes",
+   "LLM applications",
+   "Linux"
+  ]
+ },
+ {
+  "company": "Motorola Solutions",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "AI Automation - Intern",
+  "description": "Builds AI automation as an intern at a company that builds and connects technologies to help protect people, property and places. Develops autonomous agents and GenAI prototypes, processes datasets, and integrates AI APIs with AWS, Azure, or GCP using Python. Applies LangChain and OpenAI API to test and optimize AI use cases.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Autonomous agents and GenAI prototypes draw on your Python skills.",
+  "duties": [
+   "Build autonomous AI agents",
+   "Prototype GenAI applications",
+   "Evaluate emerging AI tools"
+  ],
+  "screens": [],
+  "perks": [],
+  "skills": [
+   "Python",
+   "AWS",
+   "Autonomous AI agents",
+   "GenAI frameworks"
+  ]
+ },
+ {
+  "company": "Qubixo",
+  "location": "Bengaluru",
+  "elip_fit": "Good fit",
+  "title": "Machine Learning - Internship (WFH)",
+  "description": "Works as a machine learning intern at an IT services and solutions company. Develops and evaluates machine learning models, researches algorithms, analyzes data, and assists with deploying machine learning solutions using Machine Learning, Python, and Data Science. Applies Natural Language Processing (NLP) and Deep Learning to prototypes and product features.",
+  "pay": "?12-24k a month",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "ML prototypes and deployment draw on your Python skills.",
+  "duties": [
+   "Develop and implement machine learning models",
+   "Research algorithms and techniques",
+   "Analyze complex data sets"
+  ],
+  "screens": [
+   "Python and data analytics",
+   "Machine learning and data science",
+   "R Programming"
+  ],
+  "perks": [],
+  "skills": [
+   "Machine Learning",
+   "Python",
+   "Deep Learning",
+   "NLP"
+  ]
+ },
+ {
+  "company": "kovaan",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "Software Engineering Intern (AI & Full-Stack) Remote",
+  "description": "Builds AI and full-stack features for an AI-native institutional operating platform for higher education. Develops Generative AI and Agentic AI pipelines using LLM orchestration, RAG, and tool-use integrations, alongside production web application modules and APIs. Applies Python, JavaScript, or TypeScript and modern web frameworks.",
+  "pay": "Not listed",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Build RAG pipelines with your Python and LLM experience.",
+  "duties": [
+   "Ship AI and web features",
+   "Build agentic AI pipelines",
+   "Write tested API code"
+  ],
+  "screens": [
+   "Modern development frameworks",
+   "REST or GraphQL APIs"
+  ],
+  "perks": [
+   "Monthly stipend",
+   "Pre-placement offer track",
+   "Direct CTO mentorship"
+  ],
+  "skills": [
+   "RAG",
+   "Python",
+   "LLMs",
+   "Generative AI"
+  ]
+ },
+ {
+  "company": "Karbon Card",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "Intern-Engineering (VA)",
+  "description": "AI engineering intern at a company building what it should build next. Builds and monitors applications using LLM APIs and agent frameworks on a cloud platform. Applies Python to deliver outcomes.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "LLM agents on cloud platforms, backed by your Python.",
+  "duties": [
+   "Build LLM applications",
+   "Deploy and monitor cloud apps",
+   "Own outcomes beyond tasks"
+  ],
+  "screens": [
+   "LLM APIs and agent frameworks",
+   "Cloud app deployment and monitoring",
+   "Python"
+  ],
+  "perks": [],
+  "skills": [
+   "Python",
+   "LLM APIs",
+   "Agent frameworks",
+   "Cloud platform"
+  ]
+ },
+ {
+  "company": "Dhamma Labs",
+  "location": "Hyderabad",
+  "elip_fit": "Strong fit",
+  "title": "Artificial Intelligence (AI) - Internship (WFH)",
+  "description": "Builds speech AI systems for a company developing AI-powered hardware and speech software for Indian workplaces. Improves multilingual speech-to-text, speaker diarization, and audio processing pipelines using Python, Machine Learning, and Natural Language Processing (NLP). Evaluates and deploys models with PyTorch.",
+  "pay": "?25k a month",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Multilingual speech pipelines meet your Python and PyTorch.",
+  "duties": [
+   "Tune audio preprocessing workflows",
+   "Benchmark multilingual ASR models",
+   "Measure WER and DER"
+  ],
+  "screens": [],
+  "perks": [],
+  "skills": [
+   "Machine Learning",
+   "Python",
+   "PyTorch",
+   "NLP"
+  ]
+ },
+ {
+  "company": "AKS Tech",
+  "location": "Delhi",
+  "elip_fit": "Worth a look",
+  "title": "AI/ML - Internship (WFH)",
+  "description": "Builds AI and machine learning solutions as an intern at an IT services and consulting firm. Develops machine learning algorithms, analyzes complex data, and integrates AI solutions using Machine Learning, Python, and Pandas. Applies Generative AI Tools and Java to create user content and prepare data.",
+  "pay": "?25-30k a month",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Generative AI content work draws on your ML skills.",
+  "duties": [
+   "Develop machine learning algorithms",
+   "Analyze complex datasets",
+   "Integrate AI solutions"
+  ],
+  "screens": [
+   "Python and Machine Learning",
+   "Problem solving",
+   "Data preparation"
+  ],
+  "perks": [
+   "Work from home",
+   "Three-month internship"
+  ],
+  "skills": [
+   "Machine Learning",
+   "Python",
+   "Generative AI",
+   "Data Analysis"
+  ]
+ }
+]

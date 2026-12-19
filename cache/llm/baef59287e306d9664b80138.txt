@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "It's a Bengaluru GenAI internship at a product company, centred on building autonomous agents with LangChain and the OpenAI API, which closely matches their background and preference."}

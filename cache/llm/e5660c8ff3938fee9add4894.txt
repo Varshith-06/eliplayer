@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0", "D1"], "interest": 3, "why": "The healthcare domain and agentic AI/MCP work appeal, but the role is on-site and mostly React and FastAPI full-stack development."}

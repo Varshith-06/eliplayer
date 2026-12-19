@@ -1,0 +1,295 @@
+[
+ {
+  "company": "Infineon Technologies",
+  "location": "Malacca",
+  "elip_fit": "Good fit",
+  "title": "Internship - AI, Digitalization & Software Development",
+  "description": "Builds AI and digitalization solutions at a semiconductor company. Develops and prototypes AI-based applications, agents, automations and software solutions, translating engineering and production needs into technical solutions using Generative AI and CI/CD. Applies GitHub Copilot and modern software development practices.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Generative AI prototypes meet your CI/CD experience.",
+  "duties": [
+   "Develop AI applications and agents",
+   "Translate engineering needs into solutions",
+   "Test and deploy software solutions"
+  ],
+  "screens": [
+   "Bachelor's degree in related field",
+   "Three-month internship preferred",
+   "Minimum CGPA of 3.00",
+   "(nice) GitHub Copilot familiarity",
+   "(nice) Multiple programming languages",
+   "(nice) Team-oriented approach"
+  ],
+  "perks": [],
+  "skills": [
+   "Generative AI",
+   "CI/CD",
+   "GitHub Copilot",
+   "AI agents"
+  ]
+ },
+ {
+  "company": "Infineon Technologies",
+  "location": "Malacca",
+  "elip_fit": "Strong fit",
+  "title": "Internship - Advanced Analytics, AI & Large Language Models (LLM)",
+  "description": "Builds AI and analytics solutions for a semiconductor company developing solutions for power systems and IoT. Develops predictive and anomaly-detection models, industrial computer vision, and Generative AI applications for smart manufacturing using Python, PyTorch, and RAG architectures. Applies SQL and OpenCV to support operational insights and automated inspection.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Smart manufacturing AI meets your Python and RAG skills.",
+  "duties": [
+   "Analyze manufacturing and operational datasets",
+   "Build prediction and anomaly models",
+   "Develop industrial computer vision solutions"
+  ],
+  "screens": [
+   "Relevant bachelor's degree",
+   "Six-month internship preferred",
+   "CGPA 3.00 or above"
+  ],
+  "perks": [],
+  "skills": [
+   "Python",
+   "RAG",
+   "Machine Learning",
+   "Computer Vision"
+  ]
+ },
+ {
+  "company": "Tecnod8.AI",
+  "location": "Greater Delhi Area",
+  "elip_fit": "Worth a look",
+  "title": "2026/27 B.Tech Graduates: Delhi/ NCR: Intern Full Stack (Agentic AI Applications) Development",
+  "description": "Builds agentic AI applications at an early-stage startup building AI-native solutions for Industrial and Automation use cases. Develops LLM workflows, RAG pipelines, AI agents, and responsive web applications using React.js, Python, and FastAPI. Integrates REST APIs and multimodal AI for industrial products.",
+  "pay": "?30k a month",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Agentic AI products draw on your LLM and RAG skills.",
+  "duties": [
+   "Build AI-powered web applications",
+   "Develop agentic AI workflows",
+   "Create backend services and APIs"
+  ],
+  "screens": [
+   "Strong programming skills",
+   "Problem-solving skills",
+   "Understanding of AI",
+   "(nice) Git/GitHub",
+   "(nice) Docker",
+   "(nice) Vector databases"
+  ],
+  "perks": [
+   "?30,000 monthly stipend",
+   "Full-time opportunity based on performance",
+   "Work on real customer projects"
+  ],
+  "skills": [
+   "LLMs",
+   "RAG",
+   "Python",
+   "FastAPI"
+  ]
+ },
+ {
+  "company": "Rx One Care Private Limited",
+  "location": "Gurgaon",
+  "elip_fit": "Good fit",
+  "title": "Artificial Intelligence (AI) - Internship",
+  "description": "Builds AI solutions at a company that automates customer conversations and business workflows through intelligent AI Agents. Configures and tests AI agents across voice, WhatsApp, and web, applying Natural Language Processing (NLP), Prompt Engineering, and LLMOps. Creates knowledge bases and translates customer use cases into practical solutions.",
+  "pay": "?15-20k a month",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Build AI agents with your Python and RAG skills.",
+  "duties": [
+   "Build and test AI agents",
+   "Work with LLMs, APIs, and RAG",
+   "Create and manage knowledge bases"
+  ],
+  "screens": [
+   "Full-time in-office availability",
+   "Three-month internship availability",
+   "Python, MongoDB, and Git"
+  ],
+  "perks": [
+   "Certificate",
+   "Letter of recommendation",
+   "Job offer"
+  ],
+  "skills": [
+   "Python",
+   "Machine Learning",
+   "RAG"
+  ]
+ },
+ {
+  "company": "Sankar Group",
+  "location": "Gurgaon",
+  "elip_fit": "Strong fit",
+  "title": "AI Agent Development Internship in Gurgaon",
+  "description": "Builds AI agents for a multi-vertical business group. Prototypes agents for defined tasks, connects them to tools, data sources, and APIs, and tests and refines prompt-driven workflows. Applies prompt refinement and reviews AI-generated outputs for quality and safeguards.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Build AI agents with Python, APIs, and LLM tools.",
+  "duties": [
+   "Prototype AI agents for defined tasks",
+   "Connect agents to tools and APIs",
+   "Test behavior and refine prompts"
+  ],
+  "screens": [
+   "Clear instructions and structured workflows",
+   "Testing across representative scenarios",
+   "Quality and safeguard review"
+  ],
+  "perks": [],
+  "skills": [
+   "AI agents",
+   "APIs",
+   "Prompt refinement",
+   "Testing"
+  ]
+ },
+ {
+  "company": "Flexsin Technologies",
+  "location": "Delhi",
+  "elip_fit": "Good fit",
+  "title": "Intern - AI Engineer",
+  "description": "AI Engineer intern at a technology services company. Contributes to real-time software development, testing, deployment, and support across projects in various domains. Applies Computer Science, Information Technology, Artificial Intelligence, and Data Science.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Real-time software work draws on your Python background.",
+  "duties": [
+   "Develop and test real-time software",
+   "Deploy and support ongoing projects",
+   "Collaborate across project domains"
+  ],
+  "screens": [
+   "Bachelor's degree in related field"
+  ],
+  "perks": [],
+  "skills": [
+   "Software development",
+   "Testing",
+   "Deployment",
+   "Support processes"
+  ]
+ },
+ {
+  "company": "ENPOINTE",
+  "location": "Mumbai Metropolitan Region",
+  "elip_fit": "Good fit",
+  "title": "AI/ML Engineer Internship in Mumbai",
+  "description": "Builds AI/ML solutions for a cloud and digital technology services company. Develops RAG pipelines and LLM-powered applications, and works on Machine Learning, Deep Learning, OCR, and computer vision using Python, OpenAI, Gemini, and Hugging Face. Creates AI-powered APIs with FastAPI and evaluates models.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "RAG pipelines and FastAPI APIs draw on your Python work.",
+  "duties": [
+   "Build RAG pipelines and AI APIs",
+   "Integrate models into web applications",
+   "Test and optimize models"
+  ],
+  "screens": [
+   "Python development",
+   "LLMs and vector databases",
+   "FastAPI API development",
+   "(nice) Hugging Face models",
+   "(nice) OCR and computer vision",
+   "(nice) Emerging AI technology research"
+  ],
+  "perks": [],
+  "skills": [
+   "Python",
+   "RAG",
+   "FastAPI",
+   "Machine Learning"
+  ]
+ },
+ {
+  "company": "NextGen Digital Solutions - NDS",
+  "location": "Mumbai Metropolitan Region",
+  "elip_fit": "Strong fit",
+  "title": "AI/ML Intern",
+  "description": "Works as an AI/ML intern at a company delivering digital transformation through Automation, Low Code, Analytics & AI. Develops and evaluates machine learning models, analyzes data, and builds intelligent applications using Machine Learning, Python, and Scikit-learn. Explores Generative AI and LLMs.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Generative AI projects draw on your Python and LLM skills.",
+  "duties": [
+   "Develop and evaluate machine learning models",
+   "Clean, preprocess, and analyze data",
+   "Build AI-powered applications and automation"
+  ],
+  "screens": [
+   "Python, NumPy, Pandas, Scikit-learn",
+   "Machine learning algorithms",
+   "Generative AI and LLMs"
+  ],
+  "perks": [],
+  "skills": [
+   "Machine Learning",
+   "Python",
+   "LLMs",
+   "Generative AI"
+  ]
+ },
+ {
+  "company": "E2M Solutions",
+  "location": "Ahmedabad",
+  "elip_fit": "Good fit",
+  "title": "AI Intern",
+  "description": "Builds AI products for a digital marketing firm serving digital agencies. Develops end-to-end applications with LLM APIs, Python, and REST APIs, including AI agents, RAG flows, dashboards, and document automation. Applies HTML, CSS, and JavaScript to connect frontend, backend, and databases.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Build LLM products using your Python and RAG skills.",
+  "duties": [
+   "Build AI-powered micro apps",
+   "Develop dashboards and internal tools",
+   "Create end-to-end AI solutions"
+  ],
+  "screens": [
+   "Students seeking AI engineering experience",
+   "Six-month paid internship",
+   "On-site availability in Ahmedabad"
+  ],
+  "perks": [
+   "Mentorship from the AI team",
+   "Opportunity for full-time employment"
+  ],
+  "skills": [
+   "Python",
+   "REST APIs",
+   "RAG",
+   "LLM APIs"
+  ]
+ },
+ {
+  "company": "Regal Land Clinic",
+  "location": "Nashik",
+  "elip_fit": "Good fit",
+  "title": "Intern - AI & Land Intelligence",
+  "description": "AI and land intelligence intern at a town planning, land acquisition, and development consulting firm. Applies AI to land documentation, statutory approvals, and GIS-based land intelligence, building prototypes with large language models, Python, and APIs. Explores OCR and RAG systems to organise land records and automate internal workflows.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Land records and approvals with your Python and RAG skills.",
+  "duties": [
+   "Build AI prototypes for land documentation",
+   "Develop OCR and RAG systems",
+   "Automate internal land workflows"
+  ],
+  "screens": [],
+  "perks": [],
+  "skills": [
+   "Python",
+   "RAG",
+   "APIs",
+   "OCR"
+  ]
+ }
+]

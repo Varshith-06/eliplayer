@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0"], "interest": 2, "why": "It's a remote AI internship, but Pregrad is an EdTech upskilling company, and the work is classical ML and deep learning with no LLM, RAG or agent focus."}

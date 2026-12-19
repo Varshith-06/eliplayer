@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "The core work is RAG, LLM, ML and computer vision, matching an AI internship in an Indian city, but it is listed as on-site in Mumbai and has no stated social-impact domain."}

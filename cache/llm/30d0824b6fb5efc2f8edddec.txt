@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is on-site in Bengaluru rather than Hyderabad or remote, pay is not listed, and the work is integration engineering rather than research, although the company is a software platform and the role uses Python and LLM APIs."}

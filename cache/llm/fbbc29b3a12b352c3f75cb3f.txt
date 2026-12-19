@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It is a remote India AI internship at a product-oriented AI company, but it centres on adaptive algorithms and model efficiency rather than explicitly on LLMs, agents or RAG."}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 3, "why": "It is an AI agent internship in India with core AI-systems work, but it is fully on-site in Gurgaon, with no social-impact domain and no listed pay."}

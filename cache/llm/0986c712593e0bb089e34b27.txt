@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's on-site in Navi Mumbai rather than Hyderabad or remote with no pay listed, though the AI-native software company and RAG/PyTorch work fit reasonably, despite being mostly feature building."}

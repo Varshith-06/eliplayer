@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "It is an AI internship in Bengaluru building LLM agents, retrieval and evaluations for Ambitio's own AI admissions platform, which matches her background and preferences closely."}

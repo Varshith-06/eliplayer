@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 2, "why": "Remote and a good Python/LLM/RAG match at a tech services firm focused on AI, but pay is not listed and the work is full-stack feature building rather than research."}

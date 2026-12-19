@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 3, "why": "It's an AI/ML-focused internship in Bengaluru covering GenAI, agents and MLOps, but it is on-site and in financial services, with some generic automation and cybersecurity work."}

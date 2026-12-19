@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "Remote ML internship at what is described as a managed cloud hosting platform with NLP work, but it is generic ML and data preprocessing with no mention of LLMs, agents or RAG."}

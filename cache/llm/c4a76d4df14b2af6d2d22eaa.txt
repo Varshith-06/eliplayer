@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It is a remote AI internship in India with chatbot and OpenAI API work, but it mixes in classical ML and recommendation systems, and the listing doesn't clearly show that Fortune Analytics is a services firm."}

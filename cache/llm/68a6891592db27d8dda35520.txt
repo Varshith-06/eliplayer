@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "It is in Bengaluru (hybrid) rather than Hyderabad or remote and pay isn't listed, though the LLM, RAG and evaluation work at a healthcare technology company appeals."}

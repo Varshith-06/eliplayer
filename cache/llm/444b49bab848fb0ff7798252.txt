@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is on-site in Delhi rather than Bengaluru or remote, and it focuses on robotics perception and computer vision instead of LLM or RAG work, though ERIC Robotics builds its own products."}

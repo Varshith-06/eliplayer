@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 2, "why": "It's an on-site, general software engineering internship in Bengaluru with web development experience and no real ML/AI core, so it has little appeal for an AI-focused candidate."}

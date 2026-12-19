@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0", "D1"], "interest": 2, "why": "It is an AI engineering-flavoured internship in an Indian city, but it is mainly full-stack/backend work at a design studio, fully on-site, low-paid and with no social-impact domain."}

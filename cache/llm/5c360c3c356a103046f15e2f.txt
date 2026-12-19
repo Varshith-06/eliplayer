@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 2, "why": "Apple in Hyderabad is a tech-first internship, but pay isn't listed and the work is DevOps/platform infrastructure asking for 1-3 years' experience, not ML research."}

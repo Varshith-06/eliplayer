@@ -1,0 +1,178 @@
+[
+ {
+  "company": "Amgen",
+  "location": "Hyderabad",
+  "elip_fit": "Strong fit",
+  "title": "Undergrad Intern Commercial Data Science",
+  "description": "Commercial data science intern at a biopharmaceutical company. Applies quantitative methods to healthcare commercial data, develops predictive models and forecasts, and supports experimentation and causal inference using Python, SQL and R. Evaluates model performance and communicates analytical findings.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Healthcare forecasting with Python and machine learning.",
+  "duties": [
+   "Analyze healthcare commercial data",
+   "Build predictive models and forecasts",
+   "Evaluate model performance"
+  ],
+  "screens": [
+   "Six-month full-time internship",
+   "Python, SQL and R",
+   "Quantitative methods"
+  ],
+  "perks": [
+   "Potential full-time consideration"
+  ],
+  "skills": [
+   "Machine learning",
+   "Python",
+   "SQL",
+   "R"
+  ]
+ },
+ {
+  "company": "Reducate.ai",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "Data Science - Internship (WFH)",
+  "description": "Works as a data science intern at a technology-led group building enterprise AI products. Explores datasets with descriptive statistics and visualizations, supports machine learning and AI experiments, and compares results using appropriate metrics. Applies Artificial intelligence to data preparation and analysis.",
+  "pay": "?10k a month",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Enterprise AI experiments meet your machine learning skills.",
+  "duties": [
+   "Collect and organize datasets",
+   "Explore data with statistics and visualizations",
+   "Evaluate machine learning experiments"
+  ],
+  "screens": [
+   "Work-from-home availability",
+   "Six-month availability",
+   "Relevant skills and interests"
+  ],
+  "perks": [],
+  "skills": [
+   "Machine Learning",
+   "Statistics",
+   "Data Visualization"
+  ]
+ },
+ {
+  "company": "Textify",
+  "location": "Bengaluru",
+  "elip_fit": "Good fit",
+  "title": "AI / ML & Backend Systems Intern",
+  "description": "Builds AI/ML systems for a company bridging sophisticated machine learning models and seamless user experiences. Optimizes models for on-device mobile deployment and manages model-serving pipelines, databases and scalable APIs using TensorFlow, TensorFlow Lite and Python. Deploys services with Docker and integrates mobile models with backend APIs.",
+  "pay": "Not listed",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "On-device AI optimization draws on your TensorFlow and Python.",
+  "duties": [
+   "Optimize models for mobile deployment",
+   "Build scalable REST APIs",
+   "Manage database schemas and caching"
+  ],
+  "screens": [
+   "TensorFlow and TensorFlow Lite",
+   "Python with FastAPI or Flask",
+   "RESTful API design",
+   "(nice) Keras",
+   "(nice) Model optimization",
+   "(nice) On-device ML execution"
+  ],
+  "perks": [],
+  "skills": [
+   "TensorFlow",
+   "Python",
+   "FastAPI",
+   "Docker"
+  ]
+ },
+ {
+  "company": "Sclaria",
+  "location": "India",
+  "elip_fit": "Good fit",
+  "title": "Machine Learning Internship",
+  "description": "Works as a machine learning intern at a company building solutions that apply data and intelligent systems to practical challenges. Prepares and explores datasets, then implements, tests, and evaluates machine learning models. Documents reproducible experiments and technical decisions.",
+  "pay": "?23k a month",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Model evaluation work draws on your machine learning skills.",
+  "duties": [
+   "Prepare and explore datasets",
+   "Implement and evaluate models",
+   "Document reproducible experiments"
+  ],
+  "screens": [
+   "0 years professional experience",
+   "Interest in machine learning",
+   "Clear remote communication"
+  ],
+  "perks": [
+   "Remote three-month internship",
+   "?23,000 monthly stipend"
+  ],
+  "skills": [
+   "Machine Learning",
+   "Datasets",
+   "Model Evaluation"
+  ]
+ },
+ {
+  "company": "SDM Technology",
+  "location": "India",
+  "elip_fit": "Good fit",
+  "title": "AI & Machine Learning Engineer",
+  "description": "Works as an AI and machine learning engineer for a technology company. Develops and evaluates machine learning models, explores datasets through exploratory data analysis and feature engineering, and applies Python, NumPy and Pandas. Uses Scikit-learn and basic machine learning concepts to build AI-based prototypes.",
+  "pay": "Not listed",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Build AI prototypes using Python and your ML skills.",
+  "duties": [
+   "Develop and evaluate machine learning models",
+   "Clean and preprocess datasets",
+   "Perform exploratory data analysis"
+  ],
+  "screens": [
+   "Basic Python knowledge",
+   "NumPy, Pandas, Scikit-learn",
+   "Statistics and data handling",
+   "(nice) TensorFlow or PyTorch familiarity",
+   "(nice) Analytical and problem-solving skills"
+  ],
+  "perks": [],
+  "skills": [
+   "Machine Learning",
+   "Python",
+   "Data Analysis",
+   "Statistics"
+  ]
+ },
+ {
+  "company": "ayc it healthcare",
+  "location": "Remote (India)",
+  "elip_fit": "Good fit",
+  "title": "Data Science Intern",
+  "description": "Data science intern at a healthcare technology and delivery services company. Analyzes pharmacy, delivery, customer, and platform data through exploratory data analysis, statistical modeling, and data visualization, using Python and pandas. Applies SQL and Matplotlib to identify operational trends and evaluate performance.",
+  "pay": "Not listed",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Pharmacy operations analysis using your Python skills.",
+  "duties": [
+   "Clean and analyze pharmacy data",
+   "Visualize operational and customer trends",
+   "Support delivery and platform analytics"
+  ],
+  "screens": [
+   "Data collection and cleaning",
+   "Exploratory data analysis",
+   "Data interpretation"
+  ],
+  "perks": [],
+  "skills": [
+   "Python",
+   "Data Analysis",
+   "SQL",
+   "Matplotlib"
+  ]
+ }
+]

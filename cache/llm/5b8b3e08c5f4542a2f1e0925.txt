@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's an on-site Bengaluru SDE internship (not Hyderabad or remote) focused on product feature building rather than ML research, though yellow.ai is an AI-first tech company."}

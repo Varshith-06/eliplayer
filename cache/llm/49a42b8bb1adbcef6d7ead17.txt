@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It's a remote Bangalore AI/ML internship, but the work is classical ML and data analysis with no LLM, RAG or agent work, and the vague description doesn't clearly show OpalCode is a services or training firm."}

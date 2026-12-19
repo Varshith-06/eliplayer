@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D1"], "interest": 4, "why": "It is core voice-AI work (STT, LLM and TTS pipelines) matching the candidate's skills, but it is on-site in Delhi only, which meets the stated \"any city in India or remote\" requirement yet breaks the unstated need for remote or hybrid."}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0"], "interest": 2, "why": "It is a remote Bengaluru internship, but the work is platform, backend and infrastructure engineering with AI only a nice-to-have, though the NGO donation domain adds some appeal."}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It is a remote AI/ML internship at a group that says it builds enterprise AI products, but the work is mostly data exploration and classical ML rather than LLMs or RAG, and the pay is low."}

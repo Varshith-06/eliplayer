@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 2, "why": "The role is on-site in Mumbai rather than Bengaluru or remote, eClerx is an IT and business process outsourcing services firm, and the generic software testing work has no LLM or AI content."}

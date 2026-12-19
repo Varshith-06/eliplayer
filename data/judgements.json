@@ -1,0 +1,2114 @@
+{
+ "ananya|267896f421": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It's a Bengaluru GenAI internship at a product company, centred on building autonomous agents with LangChain and the OpenAI API, which closely matches their background and preference.",
+  "saved": true
+ },
+ "ananya|47f1abbe05": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "State Street is a financial services firm building its own technology, not an IT services or training company, and this Bengaluru AI/ML internship covers agents, chatbots and RAG, though mixed with general software, cloud and cybersecurity work.",
+  "saved": true
+ },
+ "ananya|191f5df3af": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It is a Bengaluru AI engineering internship focused on agents and LLM applications at a company the listing describes as building Agentic AI products, matching her Python, LLM and backend background.",
+  "saved": true
+ },
+ "ananya|de7b421693": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "A Bengaluru AI internship at product company Motorola Solutions, centred on autonomous agents, GenAI and LangChain, which matches her LLM/agent background and preferences.",
+  "saved": true
+ },
+ "ananya|a56c12c625": {
+  "stated": "yes",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "It is a remote ML internship, but the listing says the employer is an IT services and solutions company, and the work is mostly general ML and data analysis with some NLP and no LLM, RAG or agent focus.",
+  "saved": false
+ },
+ "ananya|0170b4607c": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It's a remote internship listed in Bengaluru, building GenAI, agentic and RAG pipelines on what appears to be the company's own higher-education platform rather than services or training work.",
+  "saved": true
+ },
+ "ananya|2f5d717498": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "An on-site Bengaluru AI engineering internship building LLM and agent applications at Karbon Card, a fintech product company, matches her background and preferences closely.",
+  "saved": true
+ },
+ "ananya|0f05f301aa": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote AI/ML internship with solid Python and PyTorch work at what appears to be a product company, but it centres on speech recognition and audio processing rather than LLMs, agents or RAG.",
+  "saved": true
+ },
+ "ananya|9116dd87e5": {
+  "stated": "yes",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "It is a remote AI/ML internship with some Generative AI work, but the employer is described as an IT services and consulting firm, and the duties lean toward classical ML and data analysis.",
+  "saved": false
+ },
+ "ananya|a40e4f41e9": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a Bengaluru internship at Salesforce, a product company, with Python in the skills, but it's a generic software engineering role with no mention of AI/ML, LLMs or RAG, though the stated AI/ML focus is only loosely met.",
+  "saved": true
+ },
+ "ananya|d5c949e6a1": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a Bengaluru internship at SambaNova, a product company building an AI inference platform, but the work is mostly cloud infrastructure and DevOps (Kubernetes, Terraform) rather than building LLM, agent or RAG applications.",
+  "saved": true
+ },
+ "ananya|05511546fb": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a Bengaluru internship shipping real code at an apparently ecommerce-focused company, but the work (catalogue automation, O2C, marketing, pricing) does not clearly involve LLMs or agents, and AI/ML is only implied.",
+  "saved": true
+ },
+ "ananya|ffba9ba96b": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It is a Bengaluru AI/ML internship, but the work is basic classical ML and data analysis with no LLM, RAG or agent work, and IQVIA's mix of research services and intelligence products doesn't clearly make it a services firm under D0 from this listing.",
+  "saved": false
+ },
+ "ananya|6d41d5ea1f": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It's a Bengaluru internship at NoBroker, a product company, but it's generic web and internal-tools development with no AI/ML, LLM or RAG work mentioned, despite her asking for an AI/ML internship.",
+  "saved": false
+ },
+ "ananya|84b657bf19": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It is a Bengaluru internship at Target, a retailer with its own products, but the work is generic tech operations and automation with no mention of AI/ML, LLMs or RAG; I read the \"AI/ML\" requirement as loosely met by the listing's category, though the role itself shows no AI/ML content.",
+  "saved": false
+ },
+ "ananya|3a629212a8": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "A Bengaluru internship at a company building its own consumer fintech product, with real vision-LLM and OCR integration, though much of the work is general full-stack and automation rather than core agents or RAG.",
+  "saved": true
+ },
+ "ananya|93cbfbc606": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "Thales builds its own products and the internship is in Bengaluru, but it is general software work in aerospace and cybersecurity with no AI/ML, LLM or RAG component.",
+  "saved": false
+ },
+ "ananya|9dd3ea436e": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a Bengaluru internship at a product company with AI/NLP features, but the role is on-site backend work (\"Onsite\" is fine for Bengaluru) with only some exposure to LLM-style AI rather than core LLM, agent or RAG work.",
+  "saved": true
+ },
+ "ananya|919339d0bb": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a Bengaluru internship at a company building its own AI products, but the SDE role is generic, with no explicit LLM, agent or RAG work.",
+  "saved": true
+ },
+ "rohan|af2409b988": {
+  "stated": "unknown",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "The Hyderabad data science internship fits, but pay isn't listed and Amgen is a biopharma company rather than tech-first, though model evaluation and experimentation add some appeal.",
+  "saved": false
+ },
+ "rohan|e9dccdc67d": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote data science internship at an AI product company with some experiment evaluation, but the pay of about ₹10k a month is well below the 30k minimum.",
+  "saved": false
+ },
+ "rohan|6a04d1fb89": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote ML internship at a seemingly tech-first company that fits their Python and backend skills, but pay isn't listed and the work is deployment and API engineering rather than research or LLM work.",
+  "saved": true
+ },
+ "rohan|4f743a7bda": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "The stipend of 23k is below the 30k minimum, though it is a remote ML internship with model evaluation and experiment work, and the company appears tech-focused and the role isn't marked part-time.",
+  "saved": false
+ },
+ "rohan|21ba998edc": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote ML internship at a tech company with model evaluation work, but the pay isn't listed and the duties are fairly basic, with little research depth.",
+  "saved": true
+ },
+ "rohan|dcaa4afb3f": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 2,
+  "why": "Remote data science internship fits, but pay isn't listed and the work is operational EDA and visualization at a healthcare tech and delivery company, not the ML research he prefers.",
+  "saved": false
+ },
+ "rohan|34cf068177": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's an on-site software engineering internship in Hyderabad at a tech-first company, but it is not an ML or data science role, the stipend isn't listed, and the work is distributed systems and production monitoring rather than research.",
+  "saved": false
+ },
+ "rohan|078492b1b8": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 2,
+  "why": "Remote and a good Python/LLM/RAG match at a tech services firm focused on AI, but pay is not listed and the work is full-stack feature building rather than research.",
+  "saved": false
+ },
+ "rohan|305fda357f": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 4,
+  "why": "It's a remote Python/ML internship with algorithmic research and backend work at a product company, but pay isn't listed and the trading-experience requirement is a slight mismatch.",
+  "saved": true
+ },
+ "rohan|a980566700": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "The stipend of about 10k a month is far below the 30k minimum, though the remote LLM/RAG and evaluation work at a digital health product startup fits their background and interests well.",
+  "saved": false
+ },
+ "rohan|32e6d7ce6f": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's remote at a tech-first edtech company, but the ₹20k stipend is below the 30k minimum and the role is Django backend work rather than ML, data science or research.",
+  "saved": false
+ },
+ "rohan|b62d58528b": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a remote ML internship with model evaluation and deep learning experiments, but the ₹10k monthly pay is far below the 30k minimum, and the employer is an EdTech platform, so it isn't clearly non-tech.",
+  "saved": false
+ },
+ "rohan|bab7988d71": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 3,
+  "why": "The Hyderabad location and LLM/RAG/AI work at an enterprise software company fit well, but pay isn't listed and the role leans toward building features and APIs more than research.",
+  "saved": true
+ },
+ "rohan|a72b57703f": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 5,
+  "why": "It's a remote ML internship at a tech company doing model training, evaluation and paper reproduction, which fits well, but the pay isn't listed so the 30k minimum can't be checked.",
+  "saved": true
+ },
+ "meera|9e1afee785": {
+  "stated": "no",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It is an on-site internship in Malacca, Malaysia, so it is neither in India nor remote, though its GenAI and agent-building work is AI-centred enough not to clearly breach D0.",
+  "saved": false
+ },
+ "meera|395addee41": {
+  "stated": "no",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "The core AI/ML work (RAG, computer vision, anomaly models) fits well, but it is an on-site role in Malacca, Malaysia, which is neither in India nor remote, and it's in semiconductor manufacturing rather than a social-impact domain.",
+  "saved": false
+ },
+ "meera|164c5ae6c8": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It is an AI engineering internship in Greater Delhi centred on LLM, RAG and agent work (with full-stack delivery alongside), but it is on-site and in industrial automation rather than a social-impact domain.",
+  "saved": false
+ },
+ "meera|af0d880010": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It's an AI-agent, LLM and RAG internship in Gurgaon that matches her skills, but it requires full-time in-office work, and its customer-automation focus and configuration-heavy duties are only moderately appealing despite the healthcare-sounding company name.",
+  "saved": false
+ },
+ "meera|b17ef58f58": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It is an AI agent internship in India with core AI-systems work, but it is fully on-site in Gurgaon, with no social-impact domain and no listed pay.",
+  "saved": false
+ },
+ "meera|d9242e805f": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It is an AI engineer internship in Delhi, but it is fully on-site and the duties read as generic software development, testing and support with little concrete ML work or social-impact focus.",
+  "saved": false
+ },
+ "meera|aa02fd738d": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "The core work is RAG, LLM, ML and computer vision, matching an AI internship in an Indian city, but it is listed as on-site in Mumbai and has no stated social-impact domain.",
+  "saved": false
+ },
+ "meera|de0e61ab9e": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It is a core ML/GenAI internship in Mumbai that matches her skills, but it is on-site and shows no social-impact focus.",
+  "saved": false
+ },
+ "meera|3076660756": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It's an AI internship in India, but it's on-site in Ahmedabad and centres on end-to-end app, dashboard and frontend-backend development using LLM APIs, with a digital marketing focus rather than social impact.",
+  "saved": false
+ },
+ "meera|4687a79e2f": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is an AI internship in Nashik centred on LLM, RAG and OCR work, which fits their skills, but it is fully on-site.",
+  "saved": false
+ },
+ "meera|a92f00ac39": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 3,
+  "why": "The healthcare domain and agentic AI/MCP work appeal, but the role is on-site and mostly React and FastAPI full-stack development.",
+  "saved": false
+ },
+ "meera|5adc6dad69": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's an AI internship in an Indian city, but it is on-site and mainly full-stack web development with RAG as one part, and it has no social-impact domain.",
+  "saved": false
+ },
+ "meera|28c76114ec": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It is an on-site Bengaluru internship centred on FastAPI backend and REST API work with AI/LLM features as an add-on, though the Python and LLM work has some appeal.",
+  "saved": false
+ },
+ "meera|1177cab8fb": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "The core work is RAG, LLM apps and model evaluation, which fits her skills well, but it is on-site in Mumbai, pay isn't listed and there's no social-impact domain.",
+  "saved": false
+ },
+ "ananya|701a5bfc26": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It is a Bengaluru AI internship at Philips, a healthcare technology product company, with work centred on LLMs, RAG and agents.",
+  "saved": true
+ },
+ "ananya|973f8e5218": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Gurgaon rather than Bengaluru or remote, and the work is generic ML automation and data visualization at a beverage maker, with no LLM, RAG or agent focus.",
+  "saved": false
+ },
+ "ananya|a0a4b97f45": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 4,
+  "why": "The role is on-site in Delhi rather than Bengaluru or remote, and the employer is a political consulting firm, though the LLM voice-agent work itself is very appealing.",
+  "saved": false
+ },
+ "ananya|367374d4ae": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Delhi rather than Bengaluru or remote, and it focuses on robotics perception and computer vision instead of LLM or RAG work, though ERIC Robotics builds its own products.",
+  "saved": false
+ },
+ "ananya|c257c383bd": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It is in Mumbai (hybrid), not Bengaluru or remote, at an education-sector company (Learningmate is an edtech services firm), with a vague ML role that doesn't mention LLMs, RAG or agents.",
+  "saved": false
+ },
+ "ananya|92f1ad1a2b": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "The role is on-site in Mumbai rather than Bengaluru or remote, though its LLM/RAG/agent work fits their interests well and the listing frames the employer as building AI products for a marketing solutions provider, so it is not clearly a services firm.",
+  "saved": false
+ },
+ "ananya|f77f255d9f": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "It is on-site in Pune rather than Bengaluru or remote, and Monsoonfish is a UI/UX design studio (a services firm), though the LLM integration and backend work is moderately appealing.",
+  "saved": false
+ },
+ "ananya|d98bc814ac": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It's an on-site Bengaluru ML internship at a product company, centred on LLM retrieval pipelines, agents and evaluation, which matches their background and preferences closely.",
+  "saved": true
+ },
+ "ananya|b4b58484f3": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "The GenAI/LLM work fits well, but it is on-site in Pune rather than Bengaluru or remote, and Crisil's ratings and analytics business isn't clearly a services firm under the dealbreaker.",
+  "saved": false
+ },
+ "ananya|e3a9095803": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It's a Bengaluru AI internship centred on LLM agents, LangGraph, MCP and evals that matches her background, and the listing doesn't clearly show the employer is a services, staffing or training firm.",
+  "saved": true
+ },
+ "ananya|117463cb15": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 4,
+  "why": "The role is in Hyderabad (hybrid), not Bengaluru or remote, and the employer is a cloud-native services company, though the LLM and agentic AI work is very appealing.",
+  "saved": false
+ },
+ "ananya|e80a14fe82": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It's a remote Bangalore AI/ML internship, but the work is classical ML and data analysis with no LLM, RAG or agent work, and the vague description doesn't clearly show OpalCode is a services or training firm.",
+  "saved": false
+ },
+ "ananya|ec26ba38ad": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote ML internship with some NLP and deep learning, but it shows no clear LLM/RAG/agent work, and an \"AI learning platform\" reads as its own product rather than clearly a course company.",
+  "saved": true
+ },
+ "ananya|153ef4c7e9": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a remote AI internship in India with chatbot and OpenAI API work, but it mixes in classical ML and recommendation systems, and the listing doesn't clearly show that Fortune Analytics is a services firm.",
+  "saved": true
+ },
+ "ananya|fccff74987": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote ML internship in India that isn't clearly a services or edtech firm, but the work is generic data prep and model evaluation with no LLM, RAG or agent focus.",
+  "saved": true
+ },
+ "ananya|4ffd005728": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "Remote ML internship at what is described as a managed cloud hosting platform with NLP work, but it is generic ML and data preprocessing with no mention of LLMs, agents or RAG.",
+  "saved": true
+ },
+ "ananya|cc2283764c": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "A remote AI/ML internship in India centred on LLMs, RAG and agents matches her skills and preferences, and nothing clearly shows Pradrix is a services or training firm.",
+  "saved": true
+ },
+ "ananya|f6c0d2aeb2": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "The internship is on-site in Hyderabad rather than Bengaluru or remote, and it centres on DevOps and platform tooling (with a 1-3 years experience screen) rather than LLM or agent work.",
+  "saved": false
+ },
+ "ananya|7799aa86dd": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "CLO Virtual Fashion builds its own 3D fashion software, and this Bengaluru internship applies LLM APIs to AI-native integrations, though much of it is enterprise integration and backend work rather than core LLM/RAG.",
+  "saved": true
+ },
+ "ananya|f545a8ba10": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's an on-site general software engineering internship in Chennai at a product company, with no AI/ML, LLM or RAG work mentioned.",
+  "saved": false
+ },
+ "ananya|f4aabeba29": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a Bengaluru data science internship at what appears to be a healthcare data product company, but the work is mostly EHR analysis and statistics, with LLM extraction only a supporting part.",
+  "saved": true
+ },
+ "ananya|0ccd8fe6cc": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It's on-site in Pune rather than Bengaluru or remote; Icertis is a product software company, and the GenAI/LLM work is appealing but mixed with a lot of React/.NET full-stack development.",
+  "saved": false
+ },
+ "ananya|0bbc4f329a": {
+  "stated": "no",
+  "violated": [],
+  "interest": 5,
+  "why": "It is an AI internship focused on LLMs and agentic AI at a cybersecurity product company, but it is on-site in Hyderabad rather than Bengaluru or remote.",
+  "saved": false
+ },
+ "ananya|0bbb044a64": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It is a Bengaluru internship at what appears to be a digital pathology product company, but the work is general software development with AI/ML only implied by the imaging context and no LLM, RAG or agent work.",
+  "saved": false
+ },
+ "ananya|7c92ceebf2": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Delhi rather than Bengaluru or remote and is a general Python/API internship, not AI/ML or LLM work, though Mintoak appears to be a product fintech company.",
+  "saved": false
+ },
+ "ananya|05f25d33dc": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It is on-site in Pune, not Bengaluru or remote; privado.ai appears to be a product company, but the work is mainly full-stack, with LLM/agent/RAG experience only a nice-to-have.",
+  "saved": false
+ },
+ "ananya|ed67003610": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It is a Bengaluru ML internship at a product company, but the work is computer vision rather than the LLM, RAG or agent work she strongly prefers.",
+  "saved": false
+ },
+ "ananya|0efc641627": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a remote Bengaluru engineering internship at Give, a donation platform building its own product, but the work is mostly backend and infrastructure, with AI experimentation only a nice-to-have, despite the AI/ML ask.",
+  "saved": true
+ },
+ "ananya|f2cee74ffa": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "The role is on-site in Mumbai rather than Bengaluru or remote, eClerx is an IT and business process outsourcing services firm, and the generic software testing work has no LLM or AI content.",
+  "saved": false
+ },
+ "ananya|fa6c3a02c5": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It is a remote Bengaluru internship matching her Python and backend skills, but it is Django web development with no AI/ML, LLM or RAG work, and the listing doesn't clearly show WhatBytes is a services firm.",
+  "saved": false
+ },
+ "ananya|12dad9ac1c": {
+  "stated": "yes",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It is a remote internship with some AI contribution, but the employer is an IT consulting firm, and the work is mostly general software and database tasks using AIML rather than LLMs or RAG.",
+  "saved": false
+ },
+ "ananya|1b97df5033": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "It is on-site in Navi Mumbai rather than Bengaluru or remote, but the LLM and RAG work fits well, and 'AI-native software engineering and business automation company' does not clearly show it is a services firm.",
+  "saved": false
+ },
+ "ananya|508e406742": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Navi Mumbai rather than Bengaluru or remote, and it is mainly Django backend work with no clear LLM or RAG focus, though the company does not clearly appear to be a services firm.",
+  "saved": false
+ },
+ "ananya|1379ab20b7": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "A Bengaluru internship at a 3D fashion software product company with LLM-powered data mapping and Python fits well, though much of the work is enterprise integration rather than core LLM, agent or RAG work.",
+  "saved": true
+ },
+ "ananya|5b80df1e1c": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a remote India AI internship at a product-oriented AI company, but it centres on adaptive algorithms and model efficiency rather than explicitly on LLMs, agents or RAG.",
+  "saved": true
+ },
+ "ananya|dcf382c29b": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a remote India AI/ML internship at a company building its own AI infrastructure, but the duties are mostly classical ML and data pipelines, with no mention of LLMs, RAG or agents.",
+  "saved": true
+ },
+ "ananya|cb8db7fa4b": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "A remote AI agents and LLM internship in India at what appears to be a company building its own ad and monetization platform, matching her Python and LLM background and preference.",
+  "saved": true
+ },
+ "ananya|f53aaeeda6": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "A Bengaluru AI/ML internship at State Street, a financial services company rather than a services or training firm, with generative AI, agent and chatbot work, though mixed with automation, MLOps and cybersecurity tasks.",
+  "saved": true
+ },
+ "ananya|a7723fdb78": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It is an AI internship in Bengaluru building LLM agents, retrieval and evaluations for Ambitio's own AI admissions platform, which matches her background and preferences closely.",
+  "saved": true
+ },
+ "ananya|d102225c9d": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It's a remote AI/ML internship at a startup building its own shipping-industry AI platform, with some Agentic AI and RAG work, though much of it is classical ML, forecasting and optimization.",
+  "saved": true
+ },
+ "ananya|720489c08a": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It's a Bengaluru AI internship building LLM-powered finance agents at what appears to be a product company, matching her Python, LLM and backend experience.",
+  "saved": true
+ },
+ "ananya|7bf555f36e": {
+  "stated": "yes",
+  "violated": [
+   "D0"
+  ],
+  "interest": 4,
+  "why": "A Bengaluru AI/ML internship focused on generative AI and RAG fits well, but the listing describes Codemonk as a product engineering and IT services firm.",
+  "saved": false
+ },
+ "ananya|1969700694": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It is a Bengaluru AI internship at a company building its own AI entertainment platform, focused on LLMs, agents and RAG, which matches her background and preferences closely.",
+  "saved": true
+ },
+ "ananya|af2409b988": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Hyderabad rather than Bengaluru or remote, and the work is classical commercial data science and forecasting rather than LLM or GenAI, though Amgen is a product company.",
+  "saved": false
+ },
+ "ananya|e9dccdc67d": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It is a remote AI/ML internship at a group that says it builds enterprise AI products, but the work is mostly data exploration and classical ML rather than LLMs or RAG, and the pay is low.",
+  "saved": false
+ },
+ "ananya|6a04d1fb89": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It's a Bengaluru/remote AI/ML internship with no clear sign Textify is a services firm, but the work is on-device TensorFlow Lite optimization and backend APIs rather than LLMs, RAG or agents.",
+  "saved": false
+ },
+ "ananya|4f743a7bda": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It is a remote AI/ML internship in India, but the work is generic dataset preparation and classical model evaluation with no LLM, RAG or agent focus, and the listing doesn't clearly show whether Sclaria is a services or training firm.",
+  "saved": false
+ },
+ "ananya|21ba998edc": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It is a remote AI/ML internship, but the work is basic classical ML and data analysis with no LLM or RAG work, and the listing doesn't clearly show SDM Technology to be a services or training firm.",
+  "saved": false
+ },
+ "ananya|dcaa4afb3f": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It's a remote data science internship at what appears to be a healthcare tech and delivery company, but the work is EDA and visualization with no LLM, RAG or agent content.",
+  "saved": false
+ },
+ "ananya|34cf068177": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is an on-site Hyderabad software engineering internship, not an AI/ML role in Bengaluru or remote, and it focuses on distributed and cloud systems with no LLM or GenAI work, though Salesforce is a product company.",
+  "saved": false
+ },
+ "ananya|078492b1b8": {
+  "stated": "yes",
+  "violated": [
+   "D0"
+  ],
+  "interest": 4,
+  "why": "The remote AI/ML internship with LLM and RAG work fits well, but the listing describes Techolution as a technology services company, which is a services firm.",
+  "saved": false
+ },
+ "ananya|305fda357f": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It's a remote India internship using Python and ML at a product company, but the work is quant trading with no LLM, RAG or agent content and it screens for trading experience.",
+  "saved": false
+ },
+ "ananya|a980566700": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "A remote AI internship focused on multi-agent LangGraph and RAG work at a digital health product startup fits her closely, though the listed pay of about ₹10k a month is modest and the \"AWS Engineer\" title doesn't match the duties.",
+  "saved": true
+ },
+ "ananya|32e6d7ce6f": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It is a remote internship at a company building its own learning platform (a product, not a course or services firm), but it is Django backend work with no AI/ML or LLM content, despite the AI/ML internship she asked for.",
+  "saved": false
+ },
+ "ananya|b62d58528b": {
+  "stated": "yes",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It's a remote AI internship, but Pregrad is an EdTech upskilling company, and the work is classical ML and deep learning with no LLM, RAG or agent focus.",
+  "saved": false
+ },
+ "ananya|bab7988d71": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "The role is on-site in Hyderabad, not Bengaluru or remote, though its LLM, agent and RAG work fits well, and PCB Apps isn't clearly a services firm even though the listing mentions building AI for an enterprise software company.",
+  "saved": false
+ },
+ "ananya|a72b57703f": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a remote/Bengaluru AI internship at a company building its own voice agents and automation platform, though the work leans toward speech and deep learning model training more than LLM, agent or RAG building.",
+  "saved": true
+ },
+ "ananya|9e1afee785": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "The role is in Malacca and on-site, so it fails the Bengaluru-or-remote requirement, though Infineon is a product company and the GenAI and agents work is very appealing.",
+  "saved": false
+ },
+ "ananya|395addee41": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "It's an AI internship with some GenAI/RAG work at a product semiconductor company, but it's on-site in Malacca rather than Bengaluru or remote, and much of it is classical ML and computer vision.",
+  "saved": false
+ },
+ "ananya|164c5ae6c8": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "It is an on-site Delhi NCR internship rather than Bengaluru or remote, but the agentic AI, RAG and LLM work at a product startup is a strong match for her interests.",
+  "saved": false
+ },
+ "ananya|af0d880010": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "The role is on-site in Gurgaon, neither Bengaluru nor remote, though its LLM, RAG and AI-agent work at an apparent product company suits her well.",
+  "saved": false
+ },
+ "ananya|b17ef58f58": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "The AI agent work matches her LLM/agent preference, but it is on-site in Gurgaon rather than Bengaluru or remote, the description is thin with no pay listed, and nothing clearly shows the business group is a services firm.",
+  "saved": false
+ },
+ "ananya|d9242e805f": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 1,
+  "why": "It's an on-site Delhi role at a technology services company, with generic software testing and support duties and no LLM or GenAI work.",
+  "saved": false
+ },
+ "ananya|aa02fd738d": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "The RAG and LLM work fits well, but it is on-site in Mumbai rather than Bengaluru or remote, and the employer is a cloud and digital technology services company.",
+  "saved": false
+ },
+ "ananya|de0e61ab9e": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It is on-site in Mumbai rather than Bengaluru or remote, and NDS appears to be a digital transformation services firm (Automation, Low Code, Analytics & AI), with GenAI/LLM work only partly featured alongside classical ML.",
+  "saved": false
+ },
+ "ananya|3076660756": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 4,
+  "why": "It is on-site in Ahmedabad rather than Bengaluru or remote, and E2M is a services firm serving digital agencies, though the LLM, RAG and agent work is appealing.",
+  "saved": false
+ },
+ "ananya|4687a79e2f": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "The LLM/RAG work fits well, but it is on-site in Nashik (not Bengaluru or remote) and the employer is a consulting firm.",
+  "saved": false
+ },
+ "ananya|a92f00ac39": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "The LLM and agentic AI work with FastAPI fits her well, but it is on-site in Delhi rather than in Bengaluru or remote, with some full-stack React work mixed in.",
+  "saved": false
+ },
+ "ananya|5adc6dad69": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "It's on-site in Nagpur at a technology consulting firm, though the RAG and Python work is appealing despite the heavy React and full-stack share.",
+  "saved": false
+ },
+ "ananya|28c76114ec": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It is a Bengaluru AI/LLM backend internship at a company that describes itself as building products, matching her Python and RAG experience, though the focus is partly general FastAPI backend work and the pay is modest.",
+  "saved": true
+ },
+ "ananya|1177cab8fb": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 4,
+  "why": "It is on-site in Mumbai rather than Bengaluru or remote, and Oneture is described as a digital solutions services company, though the GenAI/RAG work itself is very appealing.",
+  "saved": false
+ },
+ "rohan|701a5bfc26": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "It is in Bengaluru (hybrid) rather than Hyderabad or remote and pay isn't listed, though the LLM, RAG and evaluation work at a healthcare technology company appeals.",
+  "saved": false
+ },
+ "rohan|973f8e5218": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It is an on-site Gurgaon role paying ₹10–12k at a beverage maker, so it misses the location and stipend requirements and isn't a tech-first company, though the ML model optimisation work has slight appeal.",
+  "saved": false
+ },
+ "rohan|a0a4b97f45": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "It's on-site in Delhi with no pay listed, at a political consulting firm rather than a tech-product company, though the voice AI and LLM pipeline work fits their skills.",
+  "saved": false
+ },
+ "rohan|367374d4ae": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It's an ML internship at a tech-first robotics company, but it is on-site in Delhi rather than Hyderabad or remote (pay is also unlisted), and the robotics perception work is only moderately aligned with their LLM/NLP research leanings.",
+  "saved": false
+ },
+ "rohan|c257c383bd": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a Mumbai hybrid role rather than Hyderabad or remote, with no pay listed, though the AI work and model evaluation appeal and an education-tech company doesn't clearly fail the tech-first test.",
+  "saved": false
+ },
+ "rohan|92f1ad1a2b": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Mumbai at ₹12–15k, missing both the Hyderabad/remote and 30k requirements, and although the LLM/RAG work fits their skills, it is app-building rather than research.",
+  "saved": false
+ },
+ "rohan|f77f255d9f": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Pune at ₹6–9k a month, failing both the location and stipend requirements, and it is mostly full-stack product engineering rather than research, though it involves some LLM work.",
+  "saved": false
+ },
+ "rohan|d98bc814ac": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "It is on-site in Bengaluru rather than Hyderabad or remote, though the LLM retrieval and evaluation work at a tech-first AI product company is very appealing.",
+  "saved": false
+ },
+ "rohan|b4b58484f3": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "It's on-site in Pune rather than Hyderabad or remote and Crisil is a ratings, research and analytics firm rather than a tech-first company, though the LLM experimentation work is fairly appealing.",
+  "saved": false
+ },
+ "rohan|e3a9095803": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It is on-site in Bengaluru, not Hyderabad or remote, though its LangGraph, MCP and LLM evaluation work for a tech product company fits their background well.",
+  "saved": false
+ },
+ "rohan|117463cb15": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 4,
+  "why": "It's a Hyderabad AI internship at a cloud-native tech services firm with LLM evaluation and experiment work that fits well, but the stipend isn't listed.",
+  "saved": true
+ },
+ "rohan|e80a14fe82": {
+  "stated": "unknown",
+  "violated": [
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's a remote AI/ML internship but pay isn't listed, it's explicitly 'WFH & Part Time', and the work is generic applied ML rather than research.",
+  "saved": false
+ },
+ "rohan|ec26ba38ad": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 4,
+  "why": "It is a remote ML/NLP internship with experimentation work at an AI learning platform, which fits their background, but no pay is listed, so the 30k minimum can't be checked.",
+  "saved": true
+ },
+ "rohan|153ef4c7e9": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote AI/ML internship matching my Python and ML skills, but the stipend isn't listed and the work is mostly building app features rather than research.",
+  "saved": true
+ },
+ "rohan|fccff74987": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "A remote ML internship at ₹35k with model evaluation and experiment documentation fits well, and nothing clearly shows a non-tech core business or part-time work, though the company description is vague.",
+  "saved": true
+ },
+ "rohan|4ffd005728": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 3,
+  "why": "Remote ML internship at a tech (cloud hosting) company with model evaluation and NLP research, but the ₹17–29k range tops out just under the 30k minimum.",
+  "saved": true
+ },
+ "rohan|cc2283764c": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 3,
+  "why": "The remote AI/ML internship fits their Python, LLM and RAG background, but pay isn't listed and the work is mostly building application features, with only some model evaluation.",
+  "saved": true
+ },
+ "rohan|f6c0d2aeb2": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 2,
+  "why": "Apple in Hyderabad is a tech-first internship, but pay isn't listed and the work is DevOps/platform infrastructure asking for 1-3 years' experience, not ML research.",
+  "saved": false
+ },
+ "rohan|7799aa86dd": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Bengaluru rather than Hyderabad or remote, pay is not listed, and the work is integration engineering rather than research, although the company is a software platform and the role uses Python and LLM APIs.",
+  "saved": false
+ },
+ "rohan|f545a8ba10": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Chennai, not Hyderabad or remote, and it is general feature-building software work at a semiconductor tech firm with no ML or data science focus.",
+  "saved": false
+ },
+ "rohan|f4aabeba29": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "It's on-site in Bengaluru rather than Hyderabad or remote (stipend also unlisted), though the tech-first health-data research work with LLM extraction is appealing.",
+  "saved": false
+ },
+ "rohan|0ccd8fe6cc": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Pune, not Hyderabad or remote, and it's mostly full-stack app building with React and .NET rather than research-flavoured ML work, though Icertis is a tech-first software company.",
+  "saved": false
+ },
+ "rohan|0bbc4f329a": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 4,
+  "why": "Hyderabad AI research internship in LLMs and agentic AI at a tech-first cybersecurity company, which fits well, but the stipend isn't listed.",
+  "saved": true
+ },
+ "rohan|0bbb044a64": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's an on-site Bengaluru role (not Hyderabad or remote) with unlisted pay, and it is app development and integration work rather than ML or data science research, though the company is a tech-first digital pathology firm.",
+  "saved": false
+ },
+ "rohan|7c92ceebf2": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Delhi at ₹15k rather than Hyderabad or remote at 30k or more, and it is Python app and API work rather than ML or research, although Mintoak is a fintech software company.",
+  "saved": false
+ },
+ "rohan|05f25d33dc": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is an on-site Pune full-stack feature-building internship, not Hyderabad or remote and not ML/data science, with pay unlisted, though the company is tech-first and the role has some optional LLM/RAG/evals overlap.",
+  "saved": false
+ },
+ "rohan|ed67003610": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a Bengaluru hybrid role, which is neither Hyderabad nor remote (pay is also unlisted), though it's a tech-first ML internship with computer vision work that is less aligned with their LLM/NLP research interest.",
+  "saved": false
+ },
+ "rohan|0efc641627": {
+  "stated": "no",
+  "violated": [
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's remote, but pays ₹20k (below the 30k floor), is a part-time WFH gig, and is general platform engineering rather than ML or research work.",
+  "saved": false
+ },
+ "rohan|f2cee74ffa": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Mumbai rather than Hyderabad or remote, and it is generic software development and testing with no ML or research work, though eClerx's core business isn't clearly established by the listing.",
+  "saved": false
+ },
+ "rohan|fa6c3a02c5": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is a remote internship at a software company that uses Python, but it is Django backend work rather than ML or data science, with no research flavour and no listed stipend.",
+  "saved": false
+ },
+ "rohan|12dad9ac1c": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It is remote but pays only ₹10k against a 30k minimum, sits in an IT consulting and solutions firm, and is mostly app feature and database work with only light AI.",
+  "saved": false
+ },
+ "rohan|1b97df5033": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's on-site in Navi Mumbai rather than Hyderabad or remote with no pay listed, though the AI-native software company and RAG/PyTorch work fit reasonably, despite being mostly feature building.",
+  "saved": false
+ },
+ "rohan|508e406742": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Navi Mumbai (not Hyderabad or remote), pays about 10–15k a month (below 30k), and is Django backend feature work rather than ML or data science, though the company is tech-first.",
+  "saved": false
+ },
+ "rohan|1379ab20b7": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It is on-site in Bengaluru rather than Hyderabad or remote, though the LLM and Python work at a software platform company fits reasonably well despite being integration engineering rather than research.",
+  "saved": false
+ },
+ "rohan|5b80df1e1c": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 4,
+  "why": "It is a remote India internship at an AI company with research-flavoured work on model efficiency and adaptive algorithms, but pay is not listed, so the 30k minimum can't be confirmed.",
+  "saved": true
+ },
+ "rohan|dcf382c29b": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 4,
+  "why": "It's a remote ML internship at an AI infrastructure company with experiment analysis and research work that fits my background, but the pay isn't listed, so I can't tell if it meets 30k a month.",
+  "saved": true
+ },
+ "rohan|cb8db7fa4b": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "Remote AI internship paying ₹30–40k matches the stated needs at an ad-tech firm where software is central, but the work is mostly building agents and connectors, with only some evaluation rather than research.",
+  "saved": true
+ },
+ "rohan|f53aaeeda6": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It is an on-site Bengaluru role (not Hyderabad or remote) with no pay listed, at State Street, a financial services company rather than a tech-first one, although the AI/ML and GenAI work has some appeal.",
+  "saved": false
+ },
+ "rohan|a7723fdb78": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "It's on-site in Bengaluru, not Hyderabad or remote, though the AI-product role with LLM evaluation work fits the background and research leaning well.",
+  "saved": false
+ },
+ "rohan|d102225c9d": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 5,
+  "why": "A remote ML research internship at a tech startup building an AI platform, with RAG and agentic work, fits the role and location requirements well, but pay is not listed, so the 30k minimum can't be checked.",
+  "saved": true
+ },
+ "rohan|720489c08a": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It is on-site in Bengaluru rather than Hyderabad or remote; the AI finance-agent work at a software company is tech-first and relevant to his LLM background, but it is more product building than research and no pay is listed.",
+  "saved": false
+ },
+ "rohan|7bf555f36e": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It's on-site in Bengaluru at ₹13–15k, failing both the location and ₹30k stipend requirements, though the GenAI/RAG work at a tech firm fits their skills but leans toward app building rather than research.",
+  "saved": false
+ },
+ "rohan|1969700694": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It is on-site in Bengaluru rather than Hyderabad or remote, and although it is a tech-first GenAI role matching their LLM/RAG skills, it is pipeline and feature building rather than research.",
+  "saved": false
+ },
+ "rohan|267896f421": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It's on-site in Bengaluru rather than Hyderabad or remote, though the GenAI agent prototyping at a tech company fits his skills reasonably well, with only light research flavour.",
+  "saved": false
+ },
+ "rohan|47f1abbe05": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "It's on-site in Bengaluru (not Hyderabad or remote) with no pay listed, and State Street is a financial services firm rather than a tech-first company, though the RAG and AI agent work has some appeal despite being application building rather than research.",
+  "saved": false
+ },
+ "rohan|191f5df3af": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "The pay (50k) and AI/agent work with evaluation suit them, but it is on-site in Bengaluru, which is neither Hyderabad nor remote.",
+  "saved": false
+ },
+ "rohan|de7b421693": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It is on-site in Bengaluru, not Hyderabad or remote (pay is also unlisted), and although Motorola Solutions is a tech company, the work is mostly building GenAI agents and prototypes rather than research.",
+  "saved": false
+ },
+ "rohan|a56c12c625": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote ML internship with some model evaluation and research, but the ₹12-24k pay is below the 30k minimum.",
+  "saved": false
+ },
+ "rohan|0170b4607c": {
+  "stated": "unknown",
+  "violated": [],
+  "interest": 3,
+  "why": "It's remote with solid LLM, RAG and agentic work at a software platform company, but the stipend isn't listed and the role leans towards building full-stack features rather than research.",
+  "saved": true
+ },
+ "rohan|2f5d717498": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's on-site in Bengaluru rather than Hyderabad or remote, pay isn't listed, and the work is app building and deployment rather than research, though the LLM/Python skills fit.",
+  "saved": false
+ },
+ "rohan|0f05f301aa": {
+  "stated": "no",
+  "violated": [],
+  "interest": 4,
+  "why": "Pay is 25k a month, below the 30k minimum, though the remote speech-AI work with ASR benchmarking and WER/DER evaluation suits their research preference.",
+  "saved": false
+ },
+ "rohan|9116dd87e5": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It's remote ML work, but the 25-30k pay doesn't guarantee my 30k minimum, it's at an IT services and consulting firm rather than a product company, and the work isn't research-focused.",
+  "saved": false
+ },
+ "rohan|a40e4f41e9": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Bengaluru, not Hyderabad or remote, and it is a general software engineering role rather than ML or data science research.",
+  "saved": false
+ },
+ "rohan|d5c949e6a1": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's an on-site Bengaluru cloud/DevOps internship, not an ML or data science role in Hyderabad or remote, though SambaNova is a tech-first AI company and Python and inference work hold some appeal.",
+  "saved": false
+ },
+ "rohan|05511546fb": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "The role is on-site in Bengaluru (not Hyderabad or remote) and is software building for ecommerce operations rather than ML or data science research, though the company's core business being non-tech isn't clear from the listing.",
+  "saved": false
+ },
+ "rohan|ffba9ba96b": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It's on-site in Bengaluru at a clinical research and healthcare intelligence services firm rather than a tech-first product company, and the work is basic ML and prototyping with little research.",
+  "saved": false
+ },
+ "rohan|6d41d5ea1f": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is an on-site Bengaluru software development role rather than an ML/data science internship in Hyderabad or remote, though NoBroker is a tech-first property platform and the generic web-feature work has little research appeal.",
+  "saved": false
+ },
+ "rohan|84b657bf19": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It is an on-site Bengaluru role (not Hyderabad or remote) at a retailer, doing general technology operations and building rather than ML or data science.",
+  "saved": false
+ },
+ "rohan|3a629212a8": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It is on-site in Bengaluru rather than Hyderabad or remote, builds consumer financial-services product features rather than selling software/AI itself, and is app-building work with little research.",
+  "saved": false
+ },
+ "rohan|93cbfbc606": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's an on-site Bengaluru software engineering internship, not an ML/data science role in Hyderabad or remote, though Thales is a technology company and Python skills overlap.",
+  "saved": false
+ },
+ "rohan|9dd3ea436e": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It's an on-site Bengaluru software engineering internship, not ML/data science in Hyderabad or remote, though it's at a tech-first AI product company with some NLP work, mostly backend building.",
+  "saved": false
+ },
+ "rohan|919339d0bb": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's an on-site Bengaluru SDE internship (not Hyderabad or remote) focused on product feature building rather than ML research, though yellow.ai is an AI-first tech company.",
+  "saved": false
+ },
+ "rohan|9e1afee785": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It is an on-site internship in Malacca, not Hyderabad or remote; Infineon is a semiconductor tech company, and the AI agent work fits their skills but leans toward application building rather than research.",
+  "saved": false
+ },
+ "rohan|395addee41": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "It's on-site in Malacca rather than Hyderabad or remote, and Infineon is a semiconductor manufacturer doing smart-manufacturing analytics, not a software/AI-product company, though the LLM/RAG and ML work is relevant.",
+  "saved": false
+ },
+ "rohan|164c5ae6c8": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's on-site in Delhi NCR rather than Hyderabad or remote (though the ₹30k pay meets the minimum), and it's mostly full-stack app building with little research, despite the relevant LLM/RAG work at a tech-first AI startup.",
+  "saved": false
+ },
+ "rohan|af0d880010": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "It is on-site in Gurgaon at 15-20k, missing both the location and stipend requirements, though the AI agent, LLM and RAG work suits his skills (it is applied building rather than research, and the core product appears to be AI automation).",
+  "saved": false
+ },
+ "rohan|b17ef58f58": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It's on-site in Gurgaon rather than Hyderabad or remote, at a multi-vertical business group rather than a tech-first company, and the work is applied agent prototyping rather than research.",
+  "saved": false
+ },
+ "rohan|d9242e805f": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It is on-site in Delhi rather than Hyderabad or remote, and the generic software development, testing and support work at a tech services firm offers little ML research.",
+  "saved": false
+ },
+ "rohan|aa02fd738d": {
+  "stated": "no",
+  "violated": [],
+  "interest": 3,
+  "why": "The LLM/RAG and model evaluation work fits well, but it's on-site in Mumbai rather than Hyderabad or remote, pay is unlisted, and the work leans towards building applications more than research.",
+  "saved": false
+ },
+ "rohan|de0e61ab9e": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's on-site in the Mumbai region rather than Hyderabad or remote (pay is also unlisted), and although it's a tech/AI services firm with relevant ML/LLM work, the role leans toward building applications more than research.",
+  "saved": false
+ },
+ "rohan|3076660756": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It is on-site in Ahmedabad rather than Hyderabad or remote, and the company is a digital marketing services firm, with app-building work rather than research.",
+  "saved": false
+ },
+ "rohan|4687a79e2f": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "It's on-site in Nashik rather than Hyderabad or remote, and the employer is a land and town planning consultancy, not a tech company, though the RAG and OCR work is moderately appealing.",
+  "saved": false
+ },
+ "rohan|a92f00ac39": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It's an on-site Delhi role (not Hyderabad or remote) with no listed pay, at a healthcare company, doing mostly full-stack app building rather than research.",
+  "saved": false
+ },
+ "rohan|5adc6dad69": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It's on-site in Nagpur (not Hyderabad or remote), at a technology consulting and supply chain solutions company, and the work is mostly app-building rather than research.",
+  "saved": false
+ },
+ "rohan|28c76114ec": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's an on-site Bengaluru backend role paying about 10k–25k a month, and although it includes some LLM features, it is app building rather than ML or research work.",
+  "saved": false
+ },
+ "rohan|1177cab8fb": {
+  "stated": "no",
+  "violated": [],
+  "interest": 2,
+  "why": "It's on-site in Mumbai rather than Hyderabad or remote and pay isn't listed, though the RAG and model evaluation work at a digital solutions tech company fits their background.",
+  "saved": false
+ },
+ "meera|701a5bfc26": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It's a hybrid Bengaluru AI internship centred on LLM, RAG, agent and evaluation work in healthcare, which matches her skills and domain preference.",
+  "saved": true
+ },
+ "meera|973f8e5218": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It is a core AI/ML internship in India, but it requires full-time in-office work in Gurgaon, and the beverage-industry process automation has no social-impact angle.",
+  "saved": false
+ },
+ "meera|a0a4b97f45": {
+  "stated": "no",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is core voice-AI work (STT, LLM and TTS pipelines) matching the candidate's skills, but it is on-site in Delhi only, which meets the stated \"any city in India or remote\" requirement yet breaks the unstated need for remote or hybrid.",
+  "saved": false
+ },
+ "meera|367374d4ae": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It is an ML-core internship in Delhi that meets the stated ask, but it is explicitly on-site, and its robotics perception focus only partly matches an LLM/RAG and backend background, with no social-impact angle.",
+  "saved": false
+ },
+ "meera|c257c383bd": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It is a hybrid AI internship in Mumbai focused on building, evaluating and deploying AI systems at an education company, though pay is unlisted and the details are thin.",
+  "saved": true
+ },
+ "meera|92f1ad1a2b": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is an AI engineering internship in India centred on LLM, RAG and agent work that matches her skills, but it is fully on-site, and its marketing domain and modest pay add no extra appeal.",
+  "saved": false
+ },
+ "meera|f77f255d9f": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It is an AI engineering-flavoured internship in an Indian city, but it is mainly full-stack/backend work at a design studio, fully on-site, low-paid and with no social-impact domain.",
+  "saved": false
+ },
+ "meera|d98bc814ac": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "Core LLM retrieval, agent and evaluation work in Bengaluru fits her AI engineer goal and background, but it is listed as on-site and has no social-impact angle.",
+  "saved": false
+ },
+ "meera|b4b58484f3": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It is a core GenAI/LLM internship in Pune that fits their skills, but it is explicitly on-site and in financial services rather than a social-impact domain.",
+  "saved": false
+ },
+ "meera|e3a9095803": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is a core agentic AI/LLM systems internship in Bengaluru that fits her LangGraph/LLM background well, but it is listed as on-site, and the fintech domain isn't a social-impact one.",
+  "saved": false
+ },
+ "meera|117463cb15": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It is a hybrid AI internship in Hyderabad centred on LLMs, agentic AI and model evaluation in Python, matching their background, though it has no social-impact domain and pay isn't listed.",
+  "saved": true
+ },
+ "meera|e80a14fe82": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "A remote AI/ML internship centred on model training and evaluation fits well, though it is generic, lists no pay or social-impact domain, and doesn't draw on LLM/RAG experience.",
+  "saved": true
+ },
+ "meera|ec26ba38ad": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 5,
+  "why": "It's a remote ML internship in India focused on building ML/NLP models for an education platform, which matches her skills and social-impact preference.",
+  "saved": true
+ },
+ "meera|153ef4c7e9": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It is a remote AI engineer internship in India centred on ML models, chatbots and recommendation systems with a good Python/ML fit, though API integration is part of it and there is no social-impact domain or listed pay.",
+  "saved": true
+ },
+ "meera|fccff74987": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "A remote India ML internship centred on data preparation, model training and evaluation fits well, though it is generic, with no LLM/RAG work or social-impact domain mentioned.",
+  "saved": true
+ },
+ "meera|4ffd005728": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a remote, ML-centred internship with NLP and deep learning work that fits their Python/ML background, but the managed cloud hosting domain has no social-impact angle and no LLM/RAG focus is mentioned.",
+  "saved": true
+ },
+ "meera|cc2283764c": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "A remote AI/ML internship in India centred on agents, RAG and LLMs fits her skills well, with API work only a supporting part, though it names no social-impact domain.",
+  "saved": true
+ },
+ "meera|f6c0d2aeb2": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's an on-site internship centred on platform and infrastructure engineering (Kubernetes, AWS, Terraform, CI/CD) rather than ML modelling or AI systems, and it asks for 1-3 years of industry experience.",
+  "saved": false
+ },
+ "meera|7799aa86dd": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It is an AI-flavoured SDE internship focused on building enterprise integrations and APIs with LLM tools rather than core ML, it is on-site in Bengaluru, and fashion software isn't a social-impact domain.",
+  "saved": false
+ },
+ "meera|f545a8ba10": {
+  "stated": "no",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 1,
+  "why": "It is a general software engineering internship with no AI/ML content and is fully on-site in Chennai, so it isn't the AI engineer internship she asked for.",
+  "saved": false
+ },
+ "meera|f4aabeba29": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is a healthcare data science internship in Bengaluru with ML and LLM extraction work, matching her interests, though it leans toward data analysis and statistics and is listed as on-site.",
+  "saved": false
+ },
+ "meera|0ccd8fe6cc": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's an on-site Pune role centred on React, .NET and backend app development with GenAI as a secondary part, and it has no social-impact angle.",
+  "saved": false
+ },
+ "meera|0bbc4f329a": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "The core work is LLM and agentic AI in an AI internship in Hyderabad, which fits her background, but it is on-site and in cybersecurity rather than a social-impact domain.",
+  "saved": false
+ },
+ "meera|0bbb044a64": {
+  "stated": "no",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It is an on-site general software development internship (Python, Node.js, React or C++) with no ML/AI work stated, so it isn't an AI engineer role, though the digital pathology healthcare domain is appealing.",
+  "saved": false
+ },
+ "meera|7c92ceebf2": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's an on-site Python/Django/REST backend internship in fintech with no ML or AI work, though it does use her Python and backend skills and is in an Indian city.",
+  "saved": false
+ },
+ "meera|05f25d33dc": {
+  "stated": "no",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It is a full-stack software engineering internship (FastAPI, Django, React) with LLM and RAG work only as nice-to-haves, not an AI engineer role, and it is on-site in Pune.",
+  "saved": false
+ },
+ "meera|ed67003610": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It is a hybrid ML internship in Bengaluru centred on computer vision modelling with Python and PyTorch, though it focuses on anti-counterfeiting rather than LLM/RAG or a social-impact domain.",
+  "saved": true
+ },
+ "meera|0efc641627": {
+  "stated": "yes",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It is a remote Bengaluru internship, but the work is platform, backend and infrastructure engineering with AI only a nice-to-have, though the NGO donation domain adds some appeal.",
+  "saved": false
+ },
+ "meera|f2cee74ffa": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It is an on-site Mumbai internship in generic software development and testing with no ML/AI work or social-impact angle; \"any city in India\" is met, but the AI engineer focus is only loosely matched by the listing's software intern role.",
+  "saved": false
+ },
+ "meera|fa6c3a02c5": {
+  "stated": "yes",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It's a remote internship in India, but it is a Django web backend role with no AI or ML work, despite her Python and backend background.",
+  "saved": false
+ },
+ "meera|12dad9ac1c": {
+  "stated": "yes",
+  "violated": [
+   "D0"
+  ],
+  "interest": 2,
+  "why": "It's a remote AI-tinged internship, but the core duties are building software features and maintaining databases with Python, MySQL and HTML, with AI (AIML) only a side contribution, at modest pay and with no social-impact angle.",
+  "saved": false
+ },
+ "meera|1b97df5033": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "The LLM/RAG and PyTorch work fits her background well and is core AI building despite some FastAPI microservice work, but the internship is fully on-site in Navi Mumbai.",
+  "saved": false
+ },
+ "meera|508e406742": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's an on-site Django/REST/SQL backend internship where AI appears only as the product context, though it does draw on Python and backend experience.",
+  "saved": false
+ },
+ "meera|1379ab20b7": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It is an on-site Bengaluru AI-flavoured internship, but the core work is building enterprise integration frameworks and APIs with LLM data mapping as a side prototype, in a 3D fashion domain with no social-impact angle.",
+  "saved": false
+ },
+ "meera|5b80df1e1c": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It's a remote India internship centred on adaptive algorithms and model efficiency, which is core ML work, though it has no healthcare or education angle.",
+  "saved": true
+ },
+ "meera|dcf382c29b": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It's a remote India AI/ML internship centred on building models and data pipelines in Python and PyTorch/TensorFlow, which fits well, though it has no social-impact domain and doesn't mention LLM/RAG work.",
+  "saved": true
+ },
+ "meera|cb8db7fa4b": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "A remote AI engineering internship in India centred on building LLM agents fits well, though the advertising and monetization domain has no social-impact appeal.",
+  "saved": true
+ },
+ "meera|f53aaeeda6": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It's an AI/ML-focused internship in Bengaluru covering GenAI, agents and MLOps, but it is on-site and in financial services, with some generic automation and cybersecurity work.",
+  "saved": false
+ },
+ "meera|a7723fdb78": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is an AI engineer internship in Bengaluru with core LLM agent, retrieval and evaluation work in an education (admissions) platform, but it is listed as fully on-site.",
+  "saved": false
+ },
+ "meera|d102225c9d": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It's a remote AI/ML internship in India centred on modelling and agentic/RAG research that matches their skills, though global shipping isn't a social-impact domain.",
+  "saved": true
+ },
+ "meera|720489c08a": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It's a core AI-agent internship in Bengaluru that fits her Python and LLM skills well, but it is on-site and in finance rather than a social-impact domain.",
+  "saved": false
+ },
+ "meera|7bf555f36e": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "The core work is generative AI, RAG and deep learning, which matches the background well, but the role is on-site in Bengaluru and shows no social-impact domain.",
+  "saved": false
+ },
+ "meera|1969700694": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "The core work is generative AI systems (multimodal pipelines, agents, RAG) that match her skills, though it is on-site in Bengaluru and in entertainment rather than a social-impact field.",
+  "saved": false
+ },
+ "meera|267896f421": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is an AI engineering internship in India centred on agents and GenAI/ML prototyping, in a public-safety domain with some social impact, but it is listed as on-site.",
+  "saved": false
+ },
+ "meera|47f1abbe05": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It is an AI-related internship in Bengaluru with RAG, agents and Python that fits her skills, but it is explicitly on-site, mixes in general app, cloud and cybersecurity work, and is in finance rather than a social-impact domain.",
+  "saved": false
+ },
+ "meera|191f5df3af": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is a core AI agent and LLM systems internship in Bengaluru that fits her skills well, but it requires full-time on-site work, and it has no stated social-impact focus.",
+  "saved": false
+ },
+ "meera|de7b421693": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is an AI engineering internship in Bengaluru centred on autonomous agents and GenAI with a public-safety angle, but it is listed as on-site.",
+  "saved": false
+ },
+ "meera|a56c12c625": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a remote, India-based ML internship centred on model development with NLP and deep learning, though it is at a generic IT services firm with no social-impact domain or explicit LLM/RAG work.",
+  "saved": true
+ },
+ "meera|0170b4607c": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It's a remote AI internship in higher education with core RAG and agentic pipeline work, though the full-stack and API duties dilute the AI focus without clearly making AI a side component.",
+  "saved": true
+ },
+ "meera|2f5d717498": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It's an AI engineering internship in Bengaluru centred on LLM APIs and agent frameworks, matching her skills, but it is fully on-site and shows no social-impact domain.",
+  "saved": false
+ },
+ "meera|0f05f301aa": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It is a remote AI internship in India whose core work is speech/NLP model benchmarking and pipelines in Python and PyTorch, though it has no clear social-impact focus and leans toward audio rather than LLM/RAG.",
+  "saved": true
+ },
+ "meera|9116dd87e5": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It is a remote, paid AI/ML internship centred on ML development and AI integration, though it sits at a generic IT consulting firm with a somewhat vague description and no social-impact domain.",
+  "saved": true
+ },
+ "meera|a40e4f41e9": {
+  "stated": "yes",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's an on-site, generic software engineering internship in Bengaluru with no AI/ML focus beyond listing Python, although the title says intern and the city is in India.",
+  "saved": false
+ },
+ "meera|d5c949e6a1": {
+  "stated": "no",
+  "violated": [
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's a cloud infrastructure and DevOps internship for AI inference services rather than an AI engineering role, and it's fully on-site in Bengaluru.",
+  "saved": false
+ },
+ "meera|05511546fb": {
+  "stated": "no",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It is an on-site, general software engineering internship in ecommerce operations with no stated ML/AI core, though shipping to real users has some appeal.",
+  "saved": false
+ },
+ "meera|ffba9ba96b": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is a core ML internship in India in a healthcare setting that fits her background, though the work is fairly basic and it is explicitly on-site.",
+  "saved": false
+ },
+ "meera|6d41d5ea1f": {
+  "stated": "no",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 1,
+  "why": "It's an on-site, general web and internal-tools software development internship with no AI/ML work, so it isn't the AI engineer internship asked for.",
+  "saved": false
+ },
+ "meera|84b657bf19": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's an on-site Bengaluru tech apprenticeship (an internship), but it is generic technology work (automation, debugging, service lifecycle) with no clear AI/ML core, and the AI engineer part of the request is only loosely met.",
+  "saved": false
+ },
+ "meera|3a629212a8": {
+  "stated": "no",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's an on-site product-builder role (not an AI engineer internship) centred on checkout, dashboards and messaging automation, with vision LLM/OCR integration only a side component.",
+  "saved": false
+ },
+ "meera|93cbfbc606": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's an on-site, general software engineering internship in Bengaluru with web development experience and no real ML/AI core, so it has little appeal for an AI-focused candidate.",
+  "saved": false
+ },
+ "meera|9dd3ea436e": {
+  "stated": "no",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's a Bengaluru internship, but it's an on-site backend/AWS engineering role where AI is only a supporting feature, not an AI engineer position.",
+  "saved": false
+ },
+ "meera|919339d0bb": {
+  "stated": "no",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It's a general SDE internship building product features, with AI/ML only loosely mentioned, and it's fully on-site in Bengaluru.",
+  "saved": false
+ },
+ "meera|af2409b988": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 4,
+  "why": "It is an on-site internship in Hyderabad with core ML modelling on healthcare data, though the commercial forecasting focus is less aligned with LLM/AI engineering.",
+  "saved": false
+ },
+ "meera|e9dccdc67d": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote AI/ML-focused data science internship matching the request, but the work is fairly basic data exploration and experiment support, pay is low or unclear, and there's no clear social-impact domain.",
+  "saved": true
+ },
+ "meera|6a04d1fb89": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote AI/ML internship with real model optimization and serving work that fits her Python and backend skills, but much of it is API and database work and it has no social-impact domain.",
+  "saved": true
+ },
+ "meera|4f743a7bda": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 3,
+  "why": "It's a remote ML internship in India centred on datasets and model evaluation, though it's generic with no social-impact domain or LLM/RAG focus.",
+  "saved": true
+ },
+ "meera|21ba998edc": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It is a remote AI/ML internship in India centred on model development and data work that matches her Python/ML background, though it shows no social-impact domain or LLM/RAG focus and lists no pay.",
+  "saved": true
+ },
+ "meera|dcaa4afb3f": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It's a remote India data science internship in healthcare using Python and data analysis, though it leans toward EDA and visualization more than core AI engineering.",
+  "saved": true
+ },
+ "meera|34cf068177": {
+  "stated": "no",
+  "violated": [
+   "D0",
+   "D1"
+  ],
+  "interest": 2,
+  "why": "It is a general software engineering internship focused on distributed systems and cloud services rather than the AI engineer role requested, and it is on-site in Hyderabad.",
+  "saved": false
+ },
+ "meera|078492b1b8": {
+  "stated": "yes",
+  "violated": [
+   "D0"
+  ],
+  "interest": 3,
+  "why": "It is a remote AI internship in India that matches the candidate's Python and LLM/RAG skills, but it is mainly full-stack CRM app development with React and HTML/CSS, with AI as an integration piece.",
+  "saved": false
+ },
+ "meera|305fda357f": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 2,
+  "why": "It's a remote India internship using Python and ML, but the core is quantitative trading research needing trading experience, with backend APIs as a side part and no social-impact angle.",
+  "saved": false
+ },
+ "meera|a980566700": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "A remote AI internship in India centred on LangGraph agents, RAG and LLM evaluation in digital health matches their skills and social-impact interest, with only some backend/API work and architecture duties on the side.",
+  "saved": true
+ },
+ "meera|32e6d7ce6f": {
+  "stated": "no",
+  "violated": [
+   "D0"
+  ],
+  "interest": 1,
+  "why": "It is a remote internship in India, but it is a Django backend developer role with no AI or ML work, so it is not an AI engineer internship.",
+  "saved": false
+ },
+ "meera|b62d58528b": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It's a remote AI internship centred on building and evaluating ML and deep learning models at an education company, though the pay is modest and it shows no LLM/RAG work.",
+  "saved": true
+ },
+ "meera|bab7988d71": {
+  "stated": "yes",
+  "violated": [
+   "D1"
+  ],
+  "interest": 3,
+  "why": "It's an AI-focused internship in Hyderabad with LLM, agent and RAG work, but it's fully on-site and has no stated social-impact domain or pay.",
+  "saved": false
+ },
+ "meera|a72b57703f": {
+  "stated": "yes",
+  "violated": [],
+  "interest": 4,
+  "why": "It is a remote AI engineering internship centred on training and evaluating speech and NLP models, which fits their Python and ML background, though it has no clear social-impact domain and pay isn't listed.",
+  "saved": true
+ }
+}

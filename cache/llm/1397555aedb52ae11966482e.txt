@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is on-site in Delhi rather than Hyderabad or remote, and the generic software development, testing and support work at a tech services firm offers little ML research."}

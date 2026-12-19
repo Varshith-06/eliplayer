@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "It is an AI internship in Nashik centred on LLM, RAG and OCR work, which fits their skills, but it is fully on-site."}

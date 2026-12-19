@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0", "D1"], "interest": 2, "why": "It's an on-site Pune role centred on React, .NET and backend app development with GenAI as a secondary part, and it has no social-impact angle."}

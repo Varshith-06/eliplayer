@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 3, "why": "It's on-site in Malacca rather than Hyderabad or remote, and Infineon is a semiconductor manufacturer doing smart-manufacturing analytics, not a software/AI-product company, though the LLM/RAG and ML work is relevant."}

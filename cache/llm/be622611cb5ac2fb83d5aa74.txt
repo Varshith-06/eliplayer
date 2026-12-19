@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "A remote AI engineering internship in India centred on building LLM agents fits well, though the advertising and monetization domain has no social-impact appeal."}

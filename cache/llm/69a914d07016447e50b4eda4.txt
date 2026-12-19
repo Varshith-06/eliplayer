@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0", "D1"], "interest": 2, "why": "It's an on-site internship centred on platform and infrastructure engineering (Kubernetes, AWS, Terraform, CI/CD) rather than ML modelling or AI systems, and it asks for 1-3 years of industry experience."}

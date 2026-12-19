@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "An on-site Bengaluru AI engineering internship building LLM and agent applications at Karbon Card, a fintech product company, matches her background and preferences closely."}

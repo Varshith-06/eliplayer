@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 2, "why": "It is in Mumbai (hybrid), not Bengaluru or remote, at an education-sector company (Learningmate is an edtech services firm), with a vague ML role that doesn't mention LLMs, RAG or agents."}

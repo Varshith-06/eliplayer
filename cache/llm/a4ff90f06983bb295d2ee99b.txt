@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "It is a healthcare data science internship in Bengaluru with ML and LLM extraction work, matching her interests, though it leans toward data analysis and statistics and is listed as on-site."}

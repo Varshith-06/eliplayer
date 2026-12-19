@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 3, "why": "It is an AI-related internship in Bengaluru with RAG, agents and Python that fits her skills, but it is explicitly on-site, mixes in general app, cloud and cybersecurity work, and is in finance rather than a social-impact domain."}

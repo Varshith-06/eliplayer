@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 2, "why": "It is an on-site Bengaluru role (not Hyderabad or remote) with no pay listed, at State Street, a financial services company rather than a tech-first one, although the AI/ML and GenAI work has some appeal."}

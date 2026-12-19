@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "The role is in Malacca and on-site, so it fails the Bengaluru-or-remote requirement, though Infineon is a product company and the GenAI and agents work is very appealing."}

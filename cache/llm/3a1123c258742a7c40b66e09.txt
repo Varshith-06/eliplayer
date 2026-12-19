@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "A Bengaluru AI internship at product company Motorola Solutions, centred on autonomous agents, GenAI and LangChain, which matches her LLM/agent background and preferences."}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0"], "interest": 2, "why": "It is a remote internship with some AI contribution, but the employer is an IT consulting firm, and the work is mostly general software and database tasks using AIML rather than LLMs or RAG."}

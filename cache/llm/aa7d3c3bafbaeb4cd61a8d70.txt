@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It's a remote AI/ML-focused data science internship matching the request, but the work is fairly basic data exploration and experiment support, pay is low or unclear, and there's no clear social-impact domain."}

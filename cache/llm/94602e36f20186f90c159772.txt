@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It's a remote India AI/ML internship centred on building models and data pipelines in Python and PyTorch/TensorFlow, which fits well, though it has no social-impact domain and doesn't mention LLM/RAG work."}

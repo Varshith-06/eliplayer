@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0", "D1"], "interest": 2, "why": "It's a general SDE internship building product features, with AI/ML only loosely mentioned, and it's fully on-site in Bengaluru."}

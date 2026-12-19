@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 4, "why": "It's a Hyderabad AI internship at a cloud-native tech services firm with LLM evaluation and experiment work that fits well, but the stipend isn't listed."}

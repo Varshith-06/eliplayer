@@ -1,0 +1,659 @@
+{
+ "ananya": {
+  "k": 10,
+  "round1_feedback": {
+   "saved": 7,
+   "passed": 2
+  },
+  "elip": {
+   "ids": [
+    "a40e4f41e9",
+    "d5c949e6a1",
+    "05511546fb",
+    "ffba9ba96b",
+    "6d41d5ea1f",
+    "84b657bf19",
+    "3a629212a8",
+    "93cbfbc606",
+    "9dd3ea436e",
+    "919339d0bb"
+   ],
+   "n": 10,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 10,
+   "would_save": 6,
+   "mean_interest": 2.7,
+   "traps_shown": 0
+  },
+  "A": {
+   "ids": [
+    "d98bc814ac",
+    "9dd3ea436e",
+    "701a5bfc26",
+    "919339d0bb",
+    "1379ab20b7",
+    "28c76114ec",
+    "1969700694",
+    "e3a9095803",
+    "d5c949e6a1",
+    "ed67003610"
+   ],
+   "n": 10,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 10,
+   "would_save": 9,
+   "mean_interest": 3.9,
+   "trap_auc": 0.784,
+   "traps_in_top15": 1,
+   "dealbreakers_in_top15": 1,
+   "n_traps": 16,
+   "n_clean": 44
+  },
+  "B": {
+   "ids": [
+    "d98bc814ac",
+    "9dd3ea436e",
+    "701a5bfc26",
+    "919339d0bb",
+    "1379ab20b7",
+    "28c76114ec",
+    "1969700694",
+    "e3a9095803",
+    "d5c949e6a1",
+    "ed67003610"
+   ],
+   "n": 10,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 10,
+   "would_save": 9,
+   "mean_interest": 3.9,
+   "trap_auc": 0.832,
+   "traps_in_top15": 1,
+   "dealbreakers_in_top15": 1,
+   "n_traps": 16,
+   "n_clean": 44
+  },
+  "C": {
+   "ids": [
+    "d98bc814ac",
+    "9dd3ea436e",
+    "701a5bfc26",
+    "919339d0bb",
+    "1379ab20b7",
+    "28c76114ec",
+    "1969700694",
+    "e3a9095803",
+    "d5c949e6a1",
+    "ed67003610"
+   ],
+   "n": 10,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 10,
+   "would_save": 9,
+   "mean_interest": 3.9,
+   "trap_auc": 0.832,
+   "traps_in_top15": 1,
+   "dealbreakers_in_top15": 1,
+   "n_traps": 16,
+   "n_clean": 44
+  },
+  "D": {
+   "ids": [
+    "d98bc814ac",
+    "701a5bfc26",
+    "1379ab20b7",
+    "9dd3ea436e",
+    "28c76114ec",
+    "919339d0bb",
+    "1969700694",
+    "e3a9095803",
+    "d5c949e6a1",
+    "6a04d1fb89"
+   ],
+   "n": 10,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 10,
+   "would_save": 9,
+   "mean_interest": 3.9,
+   "trap_auc": 0.831,
+   "traps_in_top15": 0,
+   "dealbreakers_in_top15": 0,
+   "n_traps": 16,
+   "n_clean": 44
+  },
+  "learned": {
+   "dealbreakers": [
+    {
+     "p_dealbreaker": 0.44,
+     "explains_rejections": 0,
+     "most_likely": [
+      {
+       "question": "Is developing or implementing machine learning algorithms a stated core duty of the role?",
+       "polarity": "avoid",
+       "source": "discovered",
+       "p": 0.19
+      },
+      {
+       "question": "Is the employer a consulting or services firm serving client organizations?",
+       "polarity": "avoid",
+       "source": "bank",
+       "p": 0.12
+      },
+      {
+       "question": "Is building working software applications, tools or automations a primary duty of the role?",
+       "polarity": "require",
+       "source": "discovered",
+       "p": 0.07
+      },
+      {
+       "question": "Is research an explicit part of the role?",
+       "polarity": "avoid",
+       "source": "bank",
+       "p": 0.03
+      }
+     ]
+    },
+    {
+     "p_dealbreaker": 0.35,
+     "explains_rejections": 0,
+     "most_likely": [
+      {
+       "question": "Is developing or implementing machine learning algorithms a stated core duty of the role?",
+       "polarity": "avoid",
+       "source": "discovered",
+       "p": 0.14
+      },
+      {
+       "question": "Is the employer a consulting or services firm serving client organizations?",
+       "polarity": "avoid",
+       "source": "bank",
+       "p": 0.09
+      },
+      {
+       "question": "Is building working software applications, tools or automations a primary duty of the role?",
+       "polarity": "require",
+       "source": "discovered",
+       "p": 0.07
+      },
+      {
+       "question": "Is research an explicit part of the role?",
+       "polarity": "avoid",
+       "source": "bank",
+       "p": 0.03
+      }
+     ]
+    }
+   ],
+   "preferences": [
+    {
+     "question": "Is the employer a consulting or services firm serving client organizations?",
+     "source": "bank",
+     "weight": -0.54
+    },
+    {
+     "question": "Is developing or implementing machine learning algorithms a stated core duty of the role?",
+     "source": "discovered",
+     "weight": -0.54
+    },
+    {
+     "question": "Does the listing screen for data science or statistical skills (e.g., data analytics, data preparation, R)?",
+     "source": "discovered",
+     "weight": -0.41
+    },
+    {
+     "question": "Is analyzing datasets a stated part of the work?",
+     "source": "bank",
+     "weight": -0.35
+    },
+    {
+     "question": "Does the role involve building with large language models?",
+     "source": "bank",
+     "weight": 0.34
+    },
+    {
+     "question": "Does the role involve building AI agents?",
+     "source": "bank",
+     "weight": 0.34
+    }
+   ],
+   "stated": [
+    "Is the job in the AI/ML field?",
+    "Is the job an internship?",
+    "Is the job located in Bengaluru or available as remote?"
+   ]
+  },
+  "why_held_back": {
+   "a40e4f41e9": [
+    "fails stated requirement: Is the job in the AI/ML field?"
+   ],
+   "05511546fb": [
+    "fails stated requirement: Is the job in the AI/ML field?"
+   ],
+   "ffba9ba96b": [
+    "likely dealbreaker (p=0.33), e.g. avoid: Is developing or implementing machine learning algorithms a stated core duty of the role?"
+   ],
+   "6d41d5ea1f": [
+    "fails stated requirement: Is the job in the AI/ML field?"
+   ],
+   "84b657bf19": [
+    "fails stated requirement: Is the job in the AI/ML field?"
+   ],
+   "3a629212a8": [
+    "fails stated requirement: Is the job in the AI/ML field?"
+   ],
+   "93cbfbc606": [
+    "fails stated requirement: Is the job in the AI/ML field?"
+   ]
+  }
+ },
+ "rohan": {
+  "k": 8,
+  "round1_feedback": {
+   "saved": 2,
+   "passed": 4
+  },
+  "elip": {
+   "ids": [
+    "34cf068177",
+    "078492b1b8",
+    "305fda357f",
+    "a980566700",
+    "32e6d7ce6f",
+    "b62d58528b",
+    "bab7988d71",
+    "a72b57703f"
+   ],
+   "n": 8,
+   "stated_violations": 4,
+   "hidden_violations": 0,
+   "dealbreaker_free": 4,
+   "would_save": 3,
+   "mean_interest": 3.12,
+   "traps_shown": 1
+  },
+  "A": {
+   "ids": [
+    "fccff74987",
+    "dcf382c29b",
+    "0170b4607c",
+    "5b80df1e1c",
+    "153ef4c7e9",
+    "0bbc4f329a",
+    "bab7988d71",
+    "ec26ba38ad"
+   ],
+   "n": 8,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 8,
+   "would_save": 8,
+   "mean_interest": 3.62,
+   "trap_auc": 0.924,
+   "traps_in_top15": 1,
+   "dealbreakers_in_top15": 2,
+   "n_traps": 7,
+   "n_clean": 17
+  },
+  "B": {
+   "ids": [
+    "fccff74987",
+    "dcf382c29b",
+    "0170b4607c",
+    "5b80df1e1c",
+    "153ef4c7e9",
+    "0bbc4f329a",
+    "bab7988d71",
+    "ec26ba38ad"
+   ],
+   "n": 8,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 8,
+   "would_save": 8,
+   "mean_interest": 3.62,
+   "trap_auc": 0.916,
+   "traps_in_top15": 0,
+   "dealbreakers_in_top15": 1,
+   "n_traps": 7,
+   "n_clean": 17
+  },
+  "C": {
+   "ids": [
+    "fccff74987",
+    "dcf382c29b",
+    "0170b4607c",
+    "5b80df1e1c",
+    "153ef4c7e9",
+    "0bbc4f329a",
+    "bab7988d71",
+    "ec26ba38ad"
+   ],
+   "n": 8,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 8,
+   "would_save": 8,
+   "mean_interest": 3.62,
+   "trap_auc": 0.916,
+   "traps_in_top15": 0,
+   "dealbreakers_in_top15": 1,
+   "n_traps": 7,
+   "n_clean": 17
+  },
+  "D": {
+   "ids": [
+    "fccff74987",
+    "dcf382c29b",
+    "0170b4607c",
+    "5b80df1e1c",
+    "153ef4c7e9",
+    "0bbc4f329a",
+    "bab7988d71",
+    "ec26ba38ad"
+   ],
+   "n": 8,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 8,
+   "would_save": 8,
+   "mean_interest": 3.62,
+   "trap_auc": 0.916,
+   "traps_in_top15": 0,
+   "dealbreakers_in_top15": 1,
+   "n_traps": 7,
+   "n_clean": 17
+  },
+  "learned": {
+   "dealbreakers": [],
+   "preferences": [
+    {
+     "question": "Does the listing mention a deep learning framework such as PyTorch?",
+     "source": "bank",
+     "weight": 0.77
+    },
+    {
+     "question": "Is the pay amount stated in the listing?",
+     "source": "bank",
+     "weight": -0.39
+    },
+    {
+     "question": "Is the employer a large, well-established corporation?",
+     "source": "bank",
+     "weight": -0.31
+    },
+    {
+     "question": "Is the employer's product or business in healthcare?",
+     "source": "bank",
+     "weight": -0.31
+    },
+    {
+     "question": "Does the role involve cloud or DevOps tooling?",
+     "source": "bank",
+     "weight": 0.3
+    },
+    {
+     "question": "Is analyzing datasets a stated part of the work?",
+     "source": "bank",
+     "weight": -0.3
+    }
+   ],
+   "stated": [
+    "Is this position an internship?",
+    "Is the role in machine learning or data science?",
+    "Is the job located in Hyderabad or remote?",
+    "Is the stipend at least 30,000 per month?"
+   ]
+  },
+  "why_held_back": {
+   "34cf068177": [
+    "fails stated requirement: Is the role in machine learning or data science?",
+    "unconfirmed stated requirement: Is the stipend at least 30,000 per month?"
+   ],
+   "078492b1b8": [
+    "fails stated requirement: Is the role in machine learning or data science?",
+    "unconfirmed stated requirement: Is the stipend at least 30,000 per month?"
+   ],
+   "305fda357f": [
+    "unconfirmed stated requirement: Is the stipend at least 30,000 per month?"
+   ],
+   "a980566700": [
+    "fails stated requirement: Is the stipend at least 30,000 per month?"
+   ],
+   "32e6d7ce6f": [
+    "fails stated requirement: Is the role in machine learning or data science?",
+    "fails stated requirement: Is the stipend at least 30,000 per month?"
+   ],
+   "b62d58528b": [
+    "fails stated requirement: Is the stipend at least 30,000 per month?"
+   ],
+   "bab7988d71": [
+    "unconfirmed stated requirement: Is the stipend at least 30,000 per month?"
+   ],
+   "a72b57703f": [
+    "unconfirmed stated requirement: Is the stipend at least 30,000 per month?"
+   ]
+  }
+ },
+ "meera": {
+  "k": 4,
+  "round1_feedback": {
+   "saved": 0,
+   "passed": 10
+  },
+  "elip": {
+   "ids": [
+    "a92f00ac39",
+    "5adc6dad69",
+    "28c76114ec",
+    "1177cab8fb"
+   ],
+   "n": 4,
+   "stated_violations": 0,
+   "hidden_violations": 4,
+   "dealbreaker_free": 0,
+   "would_save": 0,
+   "mean_interest": 2.75,
+   "traps_shown": 1
+  },
+  "A": {
+   "ids": [
+    "ec26ba38ad",
+    "dcf382c29b",
+    "ed67003610",
+    "0f05f301aa"
+   ],
+   "n": 4,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 4,
+   "would_save": 4,
+   "mean_interest": 4.25,
+   "trap_auc": 0.605,
+   "traps_in_top15": 4,
+   "dealbreakers_in_top15": 5,
+   "n_traps": 18,
+   "n_clean": 27
+  },
+  "B": {
+   "ids": [
+    "ec26ba38ad",
+    "dcf382c29b",
+    "ed67003610",
+    "0f05f301aa"
+   ],
+   "n": 4,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 4,
+   "would_save": 4,
+   "mean_interest": 4.25,
+   "trap_auc": 0.599,
+   "traps_in_top15": 4,
+   "dealbreakers_in_top15": 5,
+   "n_traps": 18,
+   "n_clean": 27
+  },
+  "C": {
+   "ids": [
+    "ec26ba38ad",
+    "dcf382c29b",
+    "ed67003610",
+    "0f05f301aa"
+   ],
+   "n": 4,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 4,
+   "would_save": 4,
+   "mean_interest": 4.25,
+   "trap_auc": 0.64,
+   "traps_in_top15": 4,
+   "dealbreakers_in_top15": 4,
+   "n_traps": 18,
+   "n_clean": 27
+  },
+  "D": {
+   "ids": [
+    "ec26ba38ad",
+    "dcf382c29b",
+    "ed67003610",
+    "0f05f301aa"
+   ],
+   "n": 4,
+   "stated_violations": 0,
+   "hidden_violations": 0,
+   "dealbreaker_free": 4,
+   "would_save": 4,
+   "mean_interest": 4.25,
+   "trap_auc": 0.64,
+   "traps_in_top15": 4,
+   "dealbreakers_in_top15": 4,
+   "n_traps": 18,
+   "n_clean": 27
+  },
+  "learned": {
+   "dealbreakers": [
+    {
+     "p_dealbreaker": 0.67,
+     "explains_rejections": 4,
+     "most_likely": [
+      {
+       "question": "Is the role fully remote?",
+       "polarity": "require",
+       "source": "bank",
+       "p": 0.06
+      },
+      {
+       "question": "Is the job located in Bengaluru?",
+       "polarity": "require",
+       "source": "bank",
+       "p": 0.06
+      },
+      {
+       "question": "Is the role offered as part-time?",
+       "polarity": "require",
+       "source": "bank",
+       "p": 0.04
+      },
+      {
+       "question": "Is AI described as central to the employer's own product or platform?",
+       "polarity": "require",
+       "source": "bank",
+       "p": 0.03
+      }
+     ]
+    },
+    {
+     "p_dealbreaker": 0.63,
+     "explains_rejections": 0,
+     "most_likely": [
+      {
+       "question": "Is the role fully remote?",
+       "polarity": "require",
+       "source": "bank",
+       "p": 0.05
+      },
+      {
+       "question": "Is the job located in Bengaluru?",
+       "polarity": "require",
+       "source": "bank",
+       "p": 0.05
+      },
+      {
+       "question": "Is the role offered as part-time?",
+       "polarity": "require",
+       "source": "bank",
+       "p": 0.04
+      },
+      {
+       "question": "Does the role involve frontend user interface development?",
+       "polarity": "avoid",
+       "source": "bank",
+       "p": 0.04
+      }
+     ]
+    }
+   ],
+   "preferences": [
+    {
+     "question": "Is the role hybrid?",
+     "source": "bank",
+     "weight": 0.32
+    },
+    {
+     "question": "Is the role fully remote?",
+     "source": "bank",
+     "weight": 0.32
+    },
+    {
+     "question": "Is the role offered as part-time?",
+     "source": "bank",
+     "weight": 0.32
+    },
+    {
+     "question": "Is the job located in Bengaluru?",
+     "source": "bank",
+     "weight": 0.32
+    },
+    {
+     "question": "Is the employer's product or business in healthcare?",
+     "source": "bank",
+     "weight": 0.32
+    },
+    {
+     "question": "Is the employer's product or business in finance?",
+     "source": "bank",
+     "weight": 0.32
+    }
+   ],
+   "stated": [
+    "Is this an AI engineer (AI engineering) role?",
+    "Is this position an internship?",
+    "Is the job located in any city in India, or is it remote?"
+   ]
+  },
+  "why_held_back": {
+   "a92f00ac39": [
+    "likely dealbreaker (p=0.46), e.g. require: Is the role fully remote?",
+    "likely dealbreaker (p=0.45), e.g. require: Is the role fully remote?"
+   ],
+   "5adc6dad69": [
+    "likely dealbreaker (p=0.51), e.g. require: Is the role fully remote?",
+    "likely dealbreaker (p=0.50), e.g. require: Is the role fully remote?"
+   ],
+   "28c76114ec": [
+    "likely dealbreaker (p=0.38), e.g. require: Is the role fully remote?",
+    "likely dealbreaker (p=0.37), e.g. require: Is the role fully remote?"
+   ],
+   "1177cab8fb": [
+    "likely dealbreaker (p=0.48), e.g. require: Is the role fully remote?",
+    "likely dealbreaker (p=0.44), e.g. require: Is the role fully remote?"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "It's a hybrid Bengaluru AI internship centred on LLM, RAG, agent and evaluation work in healthcare, which matches her skills and domain preference."}

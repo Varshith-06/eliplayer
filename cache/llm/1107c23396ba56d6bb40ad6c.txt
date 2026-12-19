@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It is an on-site internship in Malacca, not Hyderabad or remote; Infineon is a semiconductor tech company, and the AI agent work fits their skills but leans toward application building rather than research."}

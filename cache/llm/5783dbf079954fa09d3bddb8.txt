@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 2, "why": "It's an on-site Bengaluru tech apprenticeship (an internship), but it is generic technology work (automation, debugging, service lifecycle) with no clear AI/ML core, and the AI engineer part of the request is only loosely met."}

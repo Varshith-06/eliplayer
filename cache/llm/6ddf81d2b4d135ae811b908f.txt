@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It is a hybrid AI internship in Mumbai focused on building, evaluating and deploying AI systems at an education company, though pay is unlisted and the details are thin."}

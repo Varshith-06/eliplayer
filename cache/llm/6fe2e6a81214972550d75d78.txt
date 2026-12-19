@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It's a Bengaluru internship at a company building its own AI products, but the SDE role is generic, with no explicit LLM, agent or RAG work."}

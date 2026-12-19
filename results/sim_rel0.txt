@@ -1,0 +1,76 @@
+### relevance weight = 0.0
+
+== simulation {
+ "ananya": {
+  "A": {
+   "dealbreaker_free": 7.917,
+   "would_save": 6.917,
+   "trap_auc": 0.847,
+   "traps_in_top15": 0.083,
+   "dealbreakers_in_top15": 0.417
+  },
+  "B": {
+   "dealbreaker_free": 7.917,
+   "would_save": 6.917,
+   "trap_auc": 0.867,
+   "traps_in_top15": 0.083,
+   "dealbreakers_in_top15": 0.417
+  },
+  "C": {
+   "dealbreaker_free": 7.917,
+   "would_save": 7.25,
+   "trap_auc": 0.866,
+   "traps_in_top15": 0.083,
+   "dealbreakers_in_top15": 0.417
+  },
+  "pool_dealbreaker_free_rate": 0.57
+ },
+ "rohan": {
+  "A": {
+   "dealbreaker_free": 7.083,
+   "would_save": 6.75,
+   "trap_auc": 0.914,
+   "traps_in_top15": 0.0,
+   "dealbreakers_in_top15": 2.333
+  },
+  "B": {
+   "dealbreaker_free": 7.0,
+   "would_save": 6.667,
+   "trap_auc": 0.93,
+   "traps_in_top15": 0.0,
+   "dealbreakers_in_top15": 2.333
+  },
+  "C": {
+   "dealbreaker_free": 7.0,
+   "would_save": 6.667,
+   "trap_auc": 0.93,
+   "traps_in_top15": 0.0,
+   "dealbreakers_in_top15": 2.333
+  },
+  "pool_dealbreaker_free_rate": 0.22
+ },
+ "meera": {
+  "A": {
+   "dealbreaker_free": 7.833,
+   "would_save": 7.833,
+   "trap_auc": 0.775,
+   "traps_in_top15": 0.917,
+   "dealbreakers_in_top15": 1.667
+  },
+  "B": {
+   "dealbreaker_free": 7.833,
+   "would_save": 7.833,
+   "trap_auc": 0.766,
+   "traps_in_top15": 0.917,
+   "dealbreakers_in_top15": 1.667
+  },
+  "C": {
+   "dealbreaker_free": 7.75,
+   "would_save": 7.75,
+   "trap_auc": 0.772,
+   "traps_in_top15": 0.833,
+   "dealbreakers_in_top15": 1.583
+  },
+  "pool_dealbreaker_free_rate": 0.3
+ }
+}

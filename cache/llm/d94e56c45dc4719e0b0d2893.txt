@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is on-site in Mumbai at ₹12–15k, missing both the Hyderabad/remote and 30k requirements, and although the LLM/RAG work fits their skills, it is app-building rather than research."}

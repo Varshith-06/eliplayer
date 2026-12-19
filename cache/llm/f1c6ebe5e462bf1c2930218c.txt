@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It is on-site in Bengaluru rather than Hyderabad or remote, and although it is a tech-first GenAI role matching their LLM/RAG skills, it is pipeline and feature building rather than research."}

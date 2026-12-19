@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 2, "why": "It is remote but pays only ₹10k against a 30k minimum, sits in an IT consulting and solutions firm, and is mostly app feature and database work with only light AI."}

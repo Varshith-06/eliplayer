@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "It's a Bengaluru AI internship centred on LLM agents, LangGraph, MCP and evals that matches her background, and the listing doesn't clearly show the employer is a services, staffing or training firm."}

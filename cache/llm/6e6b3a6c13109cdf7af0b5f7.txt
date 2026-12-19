@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It's a remote ML internship in India centred on datasets and model evaluation, though it's generic with no social-impact domain or LLM/RAG focus."}

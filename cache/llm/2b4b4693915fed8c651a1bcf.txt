@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It is on-site in Bengaluru rather than Hyderabad or remote; the AI finance-agent work at a software company is tech-first and relevant to his LLM background, but it is more product building than research and no pay is listed."}

@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 3, "why": "It's a remote AI/ML internship matching my Python and ML skills, but the stipend isn't listed and the work is mostly building app features rather than research."}

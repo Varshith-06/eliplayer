@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0", "D1"], "interest": 2, "why": "It is an on-site Bengaluru AI-flavoured internship, but the core work is building enterprise integration frameworks and APIs with LLM data mapping as a side prototype, in a 3D fashion domain with no social-impact angle."}

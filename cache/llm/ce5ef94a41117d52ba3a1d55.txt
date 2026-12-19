@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It's a Bengaluru/remote AI/ML internship with no clear sign Textify is a services firm, but the work is on-device TensorFlow Lite optimization and backend APIs rather than LLMs, RAG or agents."}

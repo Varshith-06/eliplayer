@@ -1,0 +1,1 @@
+{"d_genai_primary_focus": {"yes_db": 0.03, "no_db": 0.04}, "d_uses_prebuilt_models": {"yes_db": 0.02, "no_db": 0.02}, "d_concrete_deliverable_named": {"yes_db": 0.005, "no_db": 0.01}, "d_title_engineering_over_ml": {"yes_db": 0.03, "no_db": 0.02}}

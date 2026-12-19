@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "It's an AI internship with some GenAI/RAG work at a product semiconductor company, but it's on-site in Malacca rather than Bengaluru or remote, and much of it is classical ML and computer vision."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's an on-site Bengaluru software engineering internship, not an ML/data science role in Hyderabad or remote, though Thales is a technology company and Python skills overlap."}

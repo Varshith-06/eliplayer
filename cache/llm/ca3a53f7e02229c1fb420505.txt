@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It is a remote Bengaluru internship matching her Python and backend skills, but it is Django web development with no AI/ML, LLM or RAG work, and the listing doesn't clearly show WhatBytes is a services firm."}

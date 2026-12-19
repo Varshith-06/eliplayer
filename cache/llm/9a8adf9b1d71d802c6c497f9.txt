@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 3, "why": "It's an AI-focused internship in Hyderabad with LLM, agent and RAG work, but it's fully on-site and has no stated social-impact domain or pay."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 3, "why": "It's on-site in Pune rather than Hyderabad or remote and Crisil is a ratings, research and analytics firm rather than a tech-first company, though the LLM experimentation work is fairly appealing."}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It's a remote AI/ML internship with real model optimization and serving work that fits her Python and backend skills, but much of it is API and database work and it has no social-impact domain."}

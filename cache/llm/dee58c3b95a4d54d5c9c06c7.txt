@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "The core work is generative AI systems (multimodal pipelines, agents, RAG) that match her skills, though it is on-site in Bengaluru and in entertainment rather than a social-impact field."}

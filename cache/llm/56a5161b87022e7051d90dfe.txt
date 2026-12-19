@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "Core LLM retrieval, agent and evaluation work in Bengaluru fits her AI engineer goal and background, but it is listed as on-site and has no social-impact angle."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It's a remote data science internship at an AI product company with some experiment evaluation, but the pay of about ₹10k a month is well below the 30k minimum."}

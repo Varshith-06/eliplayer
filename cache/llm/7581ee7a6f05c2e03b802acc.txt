@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "The role is on-site in Mumbai rather than Bengaluru or remote, though its LLM/RAG/agent work fits their interests well and the listing frames the employer as building AI products for a marketing solutions provider, so it is not clearly a services firm."}

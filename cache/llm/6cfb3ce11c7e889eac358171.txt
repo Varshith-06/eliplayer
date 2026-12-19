@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 3, "why": "It is on-site in Pune rather than Bengaluru or remote, and Monsoonfish is a UI/UX design studio (a services firm), though the LLM integration and backend work is moderately appealing."}

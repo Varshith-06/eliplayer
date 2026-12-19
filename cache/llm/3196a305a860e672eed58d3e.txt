@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 3, "why": "The RAG and LLM work fits well, but it is on-site in Mumbai rather than Bengaluru or remote, and the employer is a cloud and digital technology services company."}

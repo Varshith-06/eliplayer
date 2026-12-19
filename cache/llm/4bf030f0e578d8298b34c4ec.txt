@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "Pay is 25k a month, below the 30k minimum, though the remote speech-AI work with ASR benchmarking and WER/DER evaluation suits their research preference."}

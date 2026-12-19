@@ -1,0 +1,1 @@
+[{"id": "ai_ml_field", "question": "Is the job in the AI/ML field?"}, {"id": "internship", "question": "Is the job an internship?"}, {"id": "bengaluru_or_remote", "question": "Is the job located in Bengaluru or available as remote?"}]

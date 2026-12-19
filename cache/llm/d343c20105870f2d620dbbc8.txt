@@ -1,0 +1,3 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It's a remote Bengaluru internship at what appears to be a software company, but it's Django web backend work with no AI/ML or LLM content, despite the stated AI/ML requirement."}
+
+{"stated": "no", "violated": [], "interest": 2, "why": "It's a remote Bengaluru internship, but it's Django web backend work with no AI/ML or LLM content, so it misses the AI/ML requirement."}

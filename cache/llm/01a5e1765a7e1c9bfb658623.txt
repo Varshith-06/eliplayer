@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It's a Bengaluru internship at Salesforce, a product company, with Python in the skills, but it's a generic software engineering role with no mention of AI/ML, LLMs or RAG, though the stated AI/ML focus is only loosely met."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's an on-site general software engineering internship in Chennai at a product company, with no AI/ML, LLM or RAG work mentioned."}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It is a Bengaluru data science internship at what appears to be a healthcare data product company, but the work is mostly EHR analysis and statistics, with LLM extraction only a supporting part."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is on-site in Delhi at ₹15k rather than Hyderabad or remote at 30k or more, and it is Python app and API work rather than ML or research, although Mintoak is a fintech software company."}

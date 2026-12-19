@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It is a remote ML internship with model evaluation and deep learning experiments, but the ₹10k monthly pay is far below the 30k minimum, and the employer is an EdTech platform, so it isn't clearly non-tech."}

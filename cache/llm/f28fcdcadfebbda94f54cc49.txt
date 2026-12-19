@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It is a remote AI/ML internship in India, but the work is generic dataset preparation and classical model evaluation with no LLM, RAG or agent focus, and the listing doesn't clearly show whether Sclaria is a services or training firm."}

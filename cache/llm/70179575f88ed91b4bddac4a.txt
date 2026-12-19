@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's an on-site Bengaluru backend role paying about 10k–25k a month, and although it includes some LLM features, it is app building rather than ML or research work."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is on-site in Delhi rather than Bengaluru or remote and is a general Python/API internship, not AI/ML or LLM work, though Mintoak appears to be a product fintech company."}

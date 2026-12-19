@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It's a remote AI internship centred on building and evaluating ML and deep learning models at an education company, though the pay is modest and it shows no LLM/RAG work."}

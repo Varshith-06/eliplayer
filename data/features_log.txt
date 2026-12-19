@@ -1,0 +1,32 @@
+scored 43 jobs
+30 concepts
+ - pay_disclosed : Is the pay amount stated in the listing?
+ - pay_above_15k : Is the maximum stated pay more than ₹15,000 a month?
+ - fully_remote : Is the role fully remote?
+ - hybrid : Is the role hybrid?
+ - in_bengaluru : Is the job located in Bengaluru?
+ - part_time : Is the role offered as part-time?
+ - healthcare_domain : Is the employer's product or business in healthcare?
+ - finance_domain : Is the employer's product or business in finance?
+ - education_domain : Is the employer's product or business in education?
+ - physical_industry : Is the employer in an industry centered on physical goods or hardware?
+ - services_firm : Is the employer a consulting or services firm serving client organizations?
+ - ai_core_company : Is AI described as central to the employer's own product or platform?
+ - large_corporation : Is the employer a large, well-established corporation?
+ - social_mission : Is the employer's platform focused on a charitable or social-good cause?
+ - llm_work : Does the role involve building with large language models?
+ - ai_agents : Does the role involve building AI agents?
+ - rag_retrieval : Does the role involve retrieval pipelines such as RAG?
+ - model_training : Does the role involve training machine learning models?
+ - computer_vision : Does the role involve computer vision?
+ - voice_or_multimodal : Does the role involve audio or multimodal AI?
+ - data_analysis : Is analyzing datasets a stated part of the work?
+ - backend_work : Does the role involve backend or API development?
+ - frontend_work : Does the role involve frontend user interface development?
+ - cloud_devops : Does the role involve cloud or DevOps tooling?
+ - research_focus : Is research an explicit part of the role?
+ - production_shipping : Does the role involve deploying work into production?
+ - testing_debugging : Does the role involve software testing or debugging?
+ - llm_evaluation : Does the role involve evaluating LLM or agent output quality?
+ - enterprise_integration : Does the role involve integrating with enterprise business systems?
+ - pytorch_tensorflow : Does the listing mention a deep learning framework such as PyTorch?

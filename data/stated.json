@@ -1,0 +1,68 @@
+{
+ "ananya": [
+  {
+   "id": "stated_ai_ml_field",
+   "question": "Is the job in the AI/ML field?",
+   "source": "stated",
+   "meta": {}
+  },
+  {
+   "id": "stated_internship",
+   "question": "Is the job an internship?",
+   "source": "stated",
+   "meta": {}
+  },
+  {
+   "id": "stated_bengaluru_or_remote",
+   "question": "Is the job located in Bengaluru or available as remote?",
+   "source": "stated",
+   "meta": {}
+  }
+ ],
+ "rohan": [
+  {
+   "id": "stated_is_internship",
+   "question": "Is this position an internship?",
+   "source": "stated",
+   "meta": {}
+  },
+  {
+   "id": "stated_ml_or_data_science",
+   "question": "Is the role in machine learning or data science?",
+   "source": "stated",
+   "meta": {}
+  },
+  {
+   "id": "stated_hyderabad_or_remote",
+   "question": "Is the job located in Hyderabad or remote?",
+   "source": "stated",
+   "meta": {}
+  },
+  {
+   "id": "stated_stipend_at_least_30k",
+   "question": "Is the stipend at least 30,000 per month?",
+   "source": "stated",
+   "meta": {}
+  }
+ ],
+ "meera": [
+  {
+   "id": "stated_is_ai_engineering_role",
+   "question": "Is this an AI engineer (AI engineering) role?",
+   "source": "stated",
+   "meta": {}
+  },
+  {
+   "id": "stated_is_internship",
+   "question": "Is this position an internship?",
+   "source": "stated",
+   "meta": {}
+  },
+  {
+   "id": "stated_india_or_remote",
+   "question": "Is the job located in any city in India, or is it remote?",
+   "source": "stated",
+   "meta": {}
+  }
+ ]
+}

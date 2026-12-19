@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "It's a remote internship listed in Bengaluru, building GenAI, agentic and RAG pipelines on what appears to be the company's own higher-education platform rather than services or training work."}

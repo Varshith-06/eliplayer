@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0", "D1"], "interest": 2, "why": "It's an on-site product-builder role (not an AI engineer internship) centred on checkout, dashboards and messaging automation, with vision LLM/OCR integration only a side component."}

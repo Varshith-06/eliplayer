@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 4, "why": "It is a remote India internship at an AI company with research-flavoured work on model efficiency and adaptive algorithms, but pay is not listed, so the 30k minimum can't be confirmed."}

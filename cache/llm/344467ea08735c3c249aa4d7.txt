@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's on-site in the Mumbai region rather than Hyderabad or remote (pay is also unlisted), and although it's a tech/AI services firm with relevant ML/LLM work, the role leans toward building applications more than research."}

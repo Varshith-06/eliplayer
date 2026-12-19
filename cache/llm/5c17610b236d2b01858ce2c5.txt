@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It is a Bengaluru ML internship at a product company, but the work is computer vision rather than the LLM, RAG or agent work she strongly prefers."}

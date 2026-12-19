@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 2, "why": "It is on-site in Mumbai rather than Bengaluru or remote, and NDS appears to be a digital transformation services firm (Automation, Low Code, Analytics & AI), with GenAI/LLM work only partly featured alongside classical ML."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "The LLM/RAG and model evaluation work fits well, but it's on-site in Mumbai rather than Hyderabad or remote, pay is unlisted, and the work leans towards building applications more than research."}

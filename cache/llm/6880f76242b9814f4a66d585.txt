@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "The LLM/RAG and PyTorch work fits her background well and is core AI building despite some FastAPI microservice work, but the internship is fully on-site in Navi Mumbai."}

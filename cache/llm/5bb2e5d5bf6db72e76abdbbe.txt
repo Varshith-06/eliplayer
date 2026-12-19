@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It is a remote, paid AI/ML internship centred on ML development and AI integration, though it sits at a generic IT consulting firm with a somewhat vague description and no social-impact domain."}

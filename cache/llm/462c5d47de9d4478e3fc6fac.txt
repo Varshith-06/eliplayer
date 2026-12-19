@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "It's an on-site Bengaluru ML internship at a product company, centred on LLM retrieval pipelines, agents and evaluation, which matches their background and preferences closely."}

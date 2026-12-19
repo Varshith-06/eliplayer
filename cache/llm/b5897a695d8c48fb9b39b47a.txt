@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "It is an on-site Delhi NCR internship rather than Bengaluru or remote, but the agentic AI, RAG and LLM work at a product startup is a strong match for her interests."}

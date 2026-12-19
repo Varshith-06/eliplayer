@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It is on-site in Pune, not Bengaluru or remote; privado.ai appears to be a product company, but the work is mainly full-stack, with LLM/agent/RAG experience only a nice-to-have."}

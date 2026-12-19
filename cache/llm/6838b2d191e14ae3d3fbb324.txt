@@ -1,0 +1,1 @@
+{"d_is_internship": {"yes_db": 0.08, "no_db": 0.2}, "d_fully_onsite": {"yes_db": 0.12, "no_db": 0.03}, "d_fixed_short_duration": {"yes_db": 0.08, "no_db": 0.04}, "d_targets_students_or_freshers": {"yes_db": 0.03, "no_db": 0.12}}

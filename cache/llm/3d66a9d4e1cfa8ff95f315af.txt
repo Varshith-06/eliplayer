@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 3, "why": "It's on-site in Nashik rather than Hyderabad or remote, and the employer is a land and town planning consultancy, not a tech company, though the RAG and OCR work is moderately appealing."}

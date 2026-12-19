@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "The stipend of about 10k a month is far below the 30k minimum, though the remote LLM/RAG and evaluation work at a digital health product startup fits their background and interests well."}

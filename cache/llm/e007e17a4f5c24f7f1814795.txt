@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "It is an on-site internship in Hyderabad with core ML modelling on healthcare data, though the commercial forecasting focus is less aligned with LLM/AI engineering."}

@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 3, "why": "It's a remote ML internship at a seemingly tech-first company that fits their Python and backend skills, but pay isn't listed and the work is deployment and API engineering rather than research or LLM work."}

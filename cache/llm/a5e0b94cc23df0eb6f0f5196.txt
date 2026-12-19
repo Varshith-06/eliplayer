@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It's a remote AI/ML internship at a startup building its own shipping-industry AI platform, with some Agentic AI and RAG work, though much of it is classical ML, forecasting and optimization."}

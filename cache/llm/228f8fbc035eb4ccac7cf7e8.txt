@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "It's on-site in Bengaluru rather than Hyderabad or remote (stipend also unlisted), though the tech-first health-data research work with LLM extraction is appealing."}

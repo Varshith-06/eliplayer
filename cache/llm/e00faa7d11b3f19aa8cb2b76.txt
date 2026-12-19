@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0", "D1"], "interest": 3, "why": "It's an AI internship in India, but it's on-site in Ahmedabad and centres on end-to-end app, dashboard and frontend-backend development using LLM APIs, with a digital marketing focus rather than social impact."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 2, "why": "It is on-site in Bengaluru rather than Hyderabad or remote, builds consumer financial-services product features rather than selling software/AI itself, and is app-building work with little research."}

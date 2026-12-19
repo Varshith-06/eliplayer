@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "The role is on-site in Bengaluru (not Hyderabad or remote) and is software building for ecommerce operations rather than ML or data science research, though the company's core business being non-tech isn't clear from the listing."}

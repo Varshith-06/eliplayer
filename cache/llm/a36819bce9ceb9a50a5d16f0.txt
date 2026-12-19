@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's remote at a tech-first edtech company, but the ₹20k stipend is below the 30k minimum and the role is Django backend work rather than ML, data science or research."}

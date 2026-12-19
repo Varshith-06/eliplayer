@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0"], "interest": 3, "why": "It is a remote AI/ML internship with some Generative AI work, but the employer is described as an IT services and consulting firm, and the duties lean toward classical ML and data analysis."}

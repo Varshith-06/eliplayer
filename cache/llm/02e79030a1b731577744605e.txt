@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It's a remote ML internship with some NLP and deep learning, but it shows no clear LLM/RAG/agent work, and an \"AI learning platform\" reads as its own product rather than clearly a course company."}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "A Bengaluru internship at a company building its own consumer fintech product, with real vision-LLM and OCR integration, though much of the work is general full-stack and automation rather than core agents or RAG."}

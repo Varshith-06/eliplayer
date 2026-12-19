@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "A remote ML internship at ₹35k with model evaluation and experiment documentation fits well, and nothing clearly shows a non-tech core business or part-time work, though the company description is vague."}

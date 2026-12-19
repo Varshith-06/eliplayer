@@ -1,0 +1,289 @@
+[
+ {
+  "company": "Salesforce",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "Summer Intern - Software Engineer",
+  "description": "Works as a software engineer intern at a technology software company. Contributes to software engineering work as a member of a Scrum team, helping build future software releases.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Future software releases draw on your Python and Git skills.",
+  "duties": [
+   "Contribute to future software releases",
+   "Join a Scrum team",
+   "Support software engineering work"
+  ],
+  "screens": [
+   "Academic or professional experience",
+   "Internship experience"
+  ],
+  "perks": [],
+  "skills": [
+   "Software engineering",
+   "Scrum",
+   "Python"
+  ]
+ },
+ {
+  "company": "SambaNova",
+  "location": "Bengaluru",
+  "elip_fit": "Good fit",
+  "title": "Cloud Platform Engineer Intern (India)",
+  "description": "Cloud platform engineering intern at a company delivering a full-stack inference platform. Builds automation and infrastructure code for production inference services, applying Kubernetes, Terraform, and cloud computing. Uses Python and monitoring tools to support deployment, availability, and incident response.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Production inference automation draws on your Python and Kubernetes skills.",
+  "duties": [
+   "Build inference infrastructure automation",
+   "Support deployment and availability",
+   "Respond to production incidents"
+  ],
+  "screens": [
+   "Python",
+   "Kubernetes",
+   "Terraform"
+  ],
+  "perks": [
+   "12-week summer internship",
+   "Manager and peer mentorship",
+   "Final project presentation"
+  ],
+  "skills": [
+   "Python",
+   "Kubernetes",
+   "Terraform",
+   "Cloud computing"
+  ]
+ },
+ {
+  "company": "Oppdoor",
+  "location": "Bengaluru",
+  "elip_fit": "Good fit",
+  "title": "Forward Deployed Intern",
+  "description": "Works as a forward deployed engineer at a company focused on ecommerce retail. Builds and ships code on live workstreams spanning catalogue automation, O2C processing, performance marketing, or pricing, taking work from discovery to real users. Brings experience shipping a project to real users.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Live ecommerce workstreams draw on your Python skills.",
+  "duties": [
+   "Build and ship live workstream code",
+   "Work on catalogue automation or O2C",
+   "Go from discovery to shipped code"
+  ],
+  "screens": [
+   "Shipped something to a real user"
+  ],
+  "perks": [
+   "Competitive internship stipend",
+   "Direct access to FDEs and Head of Engineering"
+  ],
+  "skills": [
+   "Software Engineering"
+  ]
+ },
+ {
+  "company": "IQVIA",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "Intern",
+  "description": "AI/ML intern at a provider of clinical research services, commercial insights and healthcare intelligence. Applies machine learning and data analysis to practical projects, preparing data with Python and testing basic models. Builds simple prototypes and applications using scikit-learn and pandas.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Clinical data projects draw on your Python and ML skills.",
+  "duties": [
+   "Prepare and analyse data",
+   "Test basic machine-learning models",
+   "Build simple applications and prototypes"
+  ],
+  "screens": [
+   "Currently pursuing a relevant degree",
+   "Basic Python knowledge",
+   "Probability, statistics, linear algebra, machine learning",
+   "(nice) Data analysis or machine learning projects",
+   "(nice) Pandas, NumPy, or scikit-learn exposure",
+   "(nice) AI-assisted coding tools"
+  ],
+  "perks": [],
+  "skills": [
+   "Machine Learning",
+   "Python",
+   "Data Analysis",
+   "Statistics"
+  ]
+ },
+ {
+  "company": "NoBroker",
+  "location": "Bengaluru",
+  "elip_fit": "Good fit",
+  "title": "Software Development Intern",
+  "description": "Software Development Intern. Builds and maintains features across web applications and internal tools, applying software development skills to product and internal systems.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Web features and internal tools with your Python skills.",
+  "duties": [
+   "Build web application features",
+   "Maintain internal tools"
+  ],
+  "screens": [
+   "Logical thinking",
+   "Problem-solving ability",
+   "English communication"
+  ],
+  "perks": [],
+  "skills": [
+   "Problem-solving",
+   "Communication"
+  ]
+ },
+ {
+  "company": "Target in India",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "Apprentice - Technology",
+  "description": "Builds technology solutions as an apprentice at a retailer and e-commerce company. Contributes to the design, lifecycle management, and total cost of ownership of services, and delivers secure, scalable solutions through construction, automation, debugging, and implementation. Applies Computer Science, Information Technology, or Circuit Branch knowledge while resolving technical issues and monitoring systems capacity.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Secure scalable services draw on your Python and AWS skills.",
+  "duties": [
+   "Build technology solutions as an apprentice",
+   "Design and manage service lifecycles",
+   "Automate, debug, and implement solutions"
+  ],
+  "screens": [
+   "Computer Science knowledge",
+   "Information Technology knowledge",
+   "Circuit Branch knowledge"
+  ],
+  "perks": [
+   "Work alongside seasoned engineers",
+   "Build relationships across diverse backgrounds",
+   "Grow with Target Technology Services"
+  ],
+  "skills": [
+   "Automation",
+   "Debugging",
+   "System monitoring",
+   "Computer Science"
+  ]
+ },
+ {
+  "company": "Niyo Solutions Inc.",
+  "location": "Bengaluru",
+  "elip_fit": "Fair fit",
+  "title": "Product Builder Intern",
+  "description": "Builds consumer financial-services products as a product-builder intern. Designs and ships omnichannel checkout, upload-processing pipelines, operations dashboards, and messaging automation using REST APIs, webhooks, and image-processing tools. Applies security-conscious systems thinking and cloud storage to deliver end-to-end product flows.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "WhatsApp automation and OCR pipelines meet your REST API skills.",
+  "duties": [
+   "Build checkout across mobile, web, WhatsApp",
+   "Integrate vision LLM and OCR APIs",
+   "Create admin dashboard and messaging automation"
+  ],
+  "screens": [
+   "IIT graduate or final-year student",
+   "Tech or coding background",
+   "Immediate six-month availability",
+   "(nice) AI-native builder",
+   "(nice) Uses Cursor, Claude, or Copilot"
+  ],
+  "perks": [
+   "Work directly with leadership",
+   "Build product from V1 to users",
+   "In-office Bengaluru collaboration"
+  ],
+  "skills": [
+   "REST APIs",
+   "OCR APIs",
+   "Image processing"
+  ]
+ },
+ {
+  "company": "Thales",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "Software Intern",
+  "description": "Works as a software engineer at a company developing aerospace, cybersecurity, and digital identity technologies. Applies Data Structures, Algorithms, and Object-Oriented Design to build and validate software solutions, using C/C++, Java, JavaScript, or Python. Brings hands-on software engineering fundamentals and web development experience.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Aerospace software work with your Python and algorithms skills.",
+  "duties": [
+   "Build and validate software solutions",
+   "Develop aerospace and cybersecurity technologies"
+  ],
+  "screens": [
+   "Computer Science degree",
+   "Information Science degree",
+   "Electronics degree"
+  ],
+  "perks": [],
+  "skills": [
+   "Python",
+   "Data Structures",
+   "Algorithms",
+   "C/C++"
+  ]
+ },
+ {
+  "company": "Enterpret",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "[Backend, Onsite] Software Engineering Intern",
+  "description": "Builds backend systems for a customer intelligence platform that turns customer feedback into a structured, queryable source of truth. Develops scalable backend components on serverless architectures using AWS and supports AI feature integrations from model output to real-time inference. Applies distributed systems knowledge and modern programming skills.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Customer feedback systems with AWS backend work for you.",
+  "duties": [
+   "Build backend systems for customer intelligence",
+   "Process customer feedback with NLP",
+   "Ship AI features to production"
+  ],
+  "screens": [],
+  "perks": [],
+  "skills": [
+   "AWS",
+   "NLP",
+   "Serverless",
+   "Real-time analytics"
+  ]
+ },
+ {
+  "company": "yellow.ai (Formerly Yellow Messenger)",
+  "location": "Bengaluru",
+  "elip_fit": "Strong fit",
+  "title": "SDE Intern",
+  "description": "Software engineering intern at a company developing AI-powered solutions and tools. Builds products and features using Python, Java, and JavaScript, applying data structures and algorithms. Uses Agile methodologies and contributes to product development.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "AI-powered tools draw on your Python and ML skills.",
+  "duties": [
+   "Develop products and AI-powered tools",
+   "Analyze customer needs and market trends",
+   "Support launches and monitor performance"
+  ],
+  "screens": [
+   "Relevant bachelor's or master's degree",
+   "Python, Java, or JavaScript proficiency",
+   "Data structures and algorithms",
+   "(nice) Agile methodology familiarity",
+   "(nice) Interest in AI and NLP",
+   "(nice) Product strategy interest"
+  ],
+  "perks": [],
+  "skills": [
+   "Python",
+   "Data structures",
+   "Algorithms",
+   "Machine learning"
+  ]
+ }
+]

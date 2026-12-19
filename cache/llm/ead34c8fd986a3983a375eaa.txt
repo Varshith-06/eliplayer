@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0", "D1"], "interest": 2, "why": "It's an on-site, generic software engineering internship in Bengaluru with no AI/ML focus beyond listing Python, although the title says intern and the city is in India."}

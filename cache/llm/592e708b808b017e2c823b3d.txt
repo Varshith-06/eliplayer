@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It is a Bengaluru internship at a product company with AI/NLP features, but the role is on-site backend work (\"Onsite\" is fine for Bengaluru) with only some exposure to LLM-style AI rather than core LLM, agent or RAG work."}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "It is a core agentic AI/LLM systems internship in Bengaluru that fits her LangGraph/LLM background well, but it is listed as on-site, and the fintech domain isn't a social-impact one."}

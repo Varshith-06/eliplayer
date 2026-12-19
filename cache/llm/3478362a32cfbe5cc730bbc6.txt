@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "State Street is a financial services firm building its own technology, not an IT services or training company, and this Bengaluru AI/ML internship covers agents, chatbots and RAG, though mixed with general software, cloud and cybersecurity work."}

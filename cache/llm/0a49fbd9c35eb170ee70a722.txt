@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It's a remote AI/ML internship with solid Python and PyTorch work at what appears to be a product company, but it centres on speech recognition and audio processing rather than LLMs, agents or RAG."}

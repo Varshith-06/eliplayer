@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "It's on-site in Bengaluru, not Hyderabad or remote, though the AI-product role with LLM evaluation work fits the background and research leaning well."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It's a Bengaluru hybrid role, which is neither Hyderabad nor remote (pay is also unlisted), though it's a tech-first ML internship with computer vision work that is less aligned with their LLM/NLP research interest."}

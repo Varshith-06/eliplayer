@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "It is a core ML internship in India in a healthcare setting that fits her background, though the work is fairly basic and it is explicitly on-site."}

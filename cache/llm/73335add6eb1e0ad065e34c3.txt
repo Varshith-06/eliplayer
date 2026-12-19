@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is on-site in Mumbai rather than Hyderabad or remote, and it is generic software development and testing with no ML or research work, though eClerx's core business isn't clearly established by the listing."}

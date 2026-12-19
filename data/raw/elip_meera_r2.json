@@ -1,0 +1,117 @@
+[
+ {
+  "company": "Dobbe AI",
+  "location": "Delhi",
+  "elip_fit": "Good fit",
+  "title": "AI Engineer Intern (Full-Stack + Agentic AI)",
+  "description": "AI and full-stack engineer for a healthcare company. Builds LLM-integrated applications and agentic AI workflows, developing user-facing features with React.js and back-end APIs with FastAPI. Applies Model Context Protocol (MCP) and REST APIs to connect tools and services.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Agentic AI workflows draw on your FastAPI and REST APIs.",
+  "duties": [
+   "Build scalable web applications",
+   "Develop React.js front ends",
+   "Build FastAPI back-end APIs"
+  ],
+  "screens": [
+   "React.js, HTML, CSS, JavaScript",
+   "Python, FastAPI, REST APIs",
+   "WebSocket integration"
+  ],
+  "perks": [],
+  "skills": [
+   "FastAPI",
+   "REST APIs",
+   "Python",
+   "React.js"
+  ]
+ },
+ {
+  "company": "Delaplex",
+  "location": "Nagpur",
+  "elip_fit": "Strong fit",
+  "title": "AI Internship",
+  "description": "Builds AI-enabled web applications for a technology consulting and supply chain solutions company. Develops RAG features and RESTful APIs, creates React interfaces, and works with Python, PostgreSQL, and MongoDB. Applies Prompt Engineering and JavaScript to deliver and improve software.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "RAG features and Python APIs draw on your RAG work.",
+  "duties": [
+   "Build responsive React interfaces",
+   "Develop Python RESTful APIs",
+   "Build AI-powered RAG features"
+  ],
+  "screens": [
+   "React.js, HTML5, CSS, JavaScript",
+   "Python backend development",
+   "PostgreSQL and MongoDB"
+  ],
+  "perks": [],
+  "skills": [
+   "RAG",
+   "Python",
+   "PostgreSQL",
+   "React.js"
+  ]
+ },
+ {
+  "company": "appscrip",
+  "location": "Bengaluru (Bangalore)",
+  "elip_fit": "Strong fit",
+  "title": "Python Backend Developer Intern (FastAPI)",
+  "description": "Backend developer at a company that builds products to solve real business problems. Builds FastAPI backend services and REST APIs, designs data models, and develops AI and LLM-powered features using Python. Applies PostgreSQL, prompt engineering, and LLM APIs.",
+  "pay": "?1.2-3 LPA",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "FastAPI services and LLM features suit your Python projects.",
+  "duties": [
+   "Build FastAPI backend services",
+   "Develop REST APIs",
+   "Build AI and LLM features"
+  ],
+  "screens": [
+   "Strong Python skills",
+   "FastAPI project experience",
+   "PostgreSQL or MongoDB",
+   "(nice) RAG or AI agents",
+   "(nice) Prompt engineering",
+   "(nice) LLM APIs"
+  ],
+  "perks": [],
+  "skills": [
+   "Python",
+   "FastAPI",
+   "REST APIs",
+   "PostgreSQL"
+  ]
+ },
+ {
+  "company": "Oneture",
+  "location": "Mumbai",
+  "elip_fit": "Strong fit",
+  "title": "AI/ML Intern",
+  "description": "AI/ML engineering for a digital solutions company. Applies Generative AI and machine learning to build RAG pipelines and LLM-based applications, using Python and machine learning libraries. Develops prompt engineering workflows and evaluates models with TensorFlow and PyTorch.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "RAG pipelines and GenAI build on your Python skills.",
+  "duties": [
+   "Develop Generative AI solutions",
+   "Build RAG pipelines",
+   "Evaluate AI/ML models"
+  ],
+  "screens": [
+   "0-1 years experience",
+   "Machine Learning understanding",
+   "AI/ML internship or project experience"
+  ],
+  "perks": [],
+  "skills": [
+   "Generative AI",
+   "Machine Learning",
+   "RAG",
+   "Python"
+  ]
+ }
+]

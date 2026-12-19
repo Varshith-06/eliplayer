@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": ["D0"], "interest": 3, "why": "The Hyderabad data science internship fits, but pay isn't listed and Amgen is a biopharma company rather than tech-first, though model evaluation and experimentation add some appeal."}

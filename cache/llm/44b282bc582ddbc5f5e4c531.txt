@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 4, "why": "It is on-site in Mumbai rather than Bengaluru or remote, and Oneture is described as a digital solutions services company, though the GenAI/RAG work itself is very appealing."}

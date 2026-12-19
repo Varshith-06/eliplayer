@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0", "D1"], "interest": 2, "why": "It is an on-site Bengaluru internship centred on FastAPI backend and REST API work with AI/LLM features as an add-on, though the Python and LLM work has some appeal."}

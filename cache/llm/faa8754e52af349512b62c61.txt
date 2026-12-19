@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It is a remote/Bengaluru AI internship at a company building its own voice agents and automation platform, though the work leans toward speech and deep learning model training more than LLM, agent or RAG building."}

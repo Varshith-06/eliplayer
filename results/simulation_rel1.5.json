@@ -1,0 +1,74 @@
+{
+ "ananya": {
+  "A": {
+   "dealbreaker_free": 7.833,
+   "would_save": 7.0,
+   "trap_auc": 0.808,
+   "traps_in_top15": 0.667,
+   "dealbreakers_in_top15": 0.75
+  },
+  "B": {
+   "dealbreaker_free": 7.833,
+   "would_save": 7.0,
+   "trap_auc": 0.848,
+   "traps_in_top15": 0.667,
+   "dealbreakers_in_top15": 0.75
+  },
+  "C": {
+   "dealbreaker_free": 7.75,
+   "would_save": 7.167,
+   "trap_auc": 0.85,
+   "traps_in_top15": 0.583,
+   "dealbreakers_in_top15": 0.583
+  },
+  "pool_dealbreaker_free_rate": 0.57
+ },
+ "rohan": {
+  "A": {
+   "dealbreaker_free": 6.75,
+   "would_save": 6.667,
+   "trap_auc": 0.906,
+   "traps_in_top15": 0.167,
+   "dealbreakers_in_top15": 2.25
+  },
+  "B": {
+   "dealbreaker_free": 6.667,
+   "would_save": 6.583,
+   "trap_auc": 0.93,
+   "traps_in_top15": 0.0,
+   "dealbreakers_in_top15": 2.0
+  },
+  "C": {
+   "dealbreaker_free": 6.667,
+   "would_save": 6.583,
+   "trap_auc": 0.93,
+   "traps_in_top15": 0.0,
+   "dealbreakers_in_top15": 2.0
+  },
+  "pool_dealbreaker_free_rate": 0.22
+ },
+ "meera": {
+  "A": {
+   "dealbreaker_free": 6.0,
+   "would_save": 6.0,
+   "trap_auc": 0.659,
+   "traps_in_top15": 2.833,
+   "dealbreakers_in_top15": 4.5
+  },
+  "B": {
+   "dealbreaker_free": 6.0,
+   "would_save": 6.0,
+   "trap_auc": 0.651,
+   "traps_in_top15": 2.833,
+   "dealbreakers_in_top15": 4.5
+  },
+  "C": {
+   "dealbreaker_free": 7.083,
+   "would_save": 7.083,
+   "trap_auc": 0.685,
+   "traps_in_top15": 2.25,
+   "dealbreakers_in_top15": 3.833
+  },
+  "pool_dealbreaker_free_rate": 0.3
+ }
+}

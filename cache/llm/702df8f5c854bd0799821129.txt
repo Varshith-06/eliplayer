@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "It is a Bengaluru AI engineering internship focused on agents and LLM applications at a company the listing describes as building Agentic AI products, matching her Python, LLM and backend background."}

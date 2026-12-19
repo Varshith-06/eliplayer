@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "A remote AI agents and LLM internship in India at what appears to be a company building its own ad and monetization platform, matching her Python and LLM background and preference."}

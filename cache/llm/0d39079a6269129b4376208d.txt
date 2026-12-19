@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 3, "why": "It's on-site in Delhi with no pay listed, at a political consulting firm rather than a tech-product company, though the voice AI and LLM pipeline work fits their skills."}

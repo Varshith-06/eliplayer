@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "A remote AI internship focused on multi-agent LangGraph and RAG work at a digital health product startup fits her closely, though the listed pay of about ₹10k a month is modest and the \"AWS Engineer\" title doesn't match the duties."}

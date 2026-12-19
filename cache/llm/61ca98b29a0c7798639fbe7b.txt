@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 4, "why": "It is on-site in Ahmedabad rather than Bengaluru or remote, and E2M is a services firm serving digital agencies, though the LLM, RAG and agent work is appealing."}

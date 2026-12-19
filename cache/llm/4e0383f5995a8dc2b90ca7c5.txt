@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It's on-site in Bengaluru rather than Hyderabad or remote, though the GenAI agent prototyping at a tech company fits his skills reasonably well, with only light research flavour."}

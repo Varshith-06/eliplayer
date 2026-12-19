@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 5, "why": "A remote ML research internship at a tech startup building an AI platform, with RAG and agentic work, fits the role and location requirements well, but pay is not listed, so the 30k minimum can't be checked."}

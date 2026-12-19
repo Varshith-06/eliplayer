@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "It is a Bengaluru AI internship at a company building its own AI entertainment platform, focused on LLMs, agents and RAG, which matches her background and preferences closely."}

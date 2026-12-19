@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "CLO Virtual Fashion builds its own 3D fashion software, and this Bengaluru internship applies LLM APIs to AI-native integrations, though much of it is enterprise integration and backend work rather than core LLM/RAG."}

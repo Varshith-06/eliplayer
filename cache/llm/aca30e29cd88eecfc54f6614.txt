@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It is a remote India AI/ML internship at a company building its own AI infrastructure, but the duties are mostly classical ML and data pipelines, with no mention of LLMs, RAG or agents."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is an on-site Bengaluru software development role rather than an ML/data science internship in Hyderabad or remote, though NoBroker is a tech-first property platform and the generic web-feature work has little research appeal."}

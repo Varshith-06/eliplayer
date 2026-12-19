@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is on-site in Navi Mumbai (not Hyderabad or remote), pays about 10–15k a month (below 30k), and is Django backend feature work rather than ML or data science, though the company is tech-first."}

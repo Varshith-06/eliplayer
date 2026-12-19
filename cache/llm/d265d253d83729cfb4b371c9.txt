@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "It's a core AI-agent internship in Bengaluru that fits her Python and LLM skills well, but it is on-site and in finance rather than a social-impact domain."}

@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 3, "why": "It's remote with solid LLM, RAG and agentic work at a software platform company, but the stipend isn't listed and the role leans towards building full-stack features rather than research."}

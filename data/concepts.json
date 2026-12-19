@@ -1,0 +1,182 @@
+[
+ {
+  "id": "pay_disclosed",
+  "question": "Is the pay amount stated in the listing?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "pay_above_15k",
+  "question": "Is the maximum stated pay more than ₹15,000 a month?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "fully_remote",
+  "question": "Is the role fully remote?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "hybrid",
+  "question": "Is the role hybrid?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "in_bengaluru",
+  "question": "Is the job located in Bengaluru?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "part_time",
+  "question": "Is the role offered as part-time?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "healthcare_domain",
+  "question": "Is the employer's product or business in healthcare?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "finance_domain",
+  "question": "Is the employer's product or business in finance?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "education_domain",
+  "question": "Is the employer's product or business in education?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "physical_industry",
+  "question": "Is the employer in an industry centered on physical goods or hardware?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "services_firm",
+  "question": "Is the employer a consulting or services firm serving client organizations?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "ai_core_company",
+  "question": "Is AI described as central to the employer's own product or platform?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "large_corporation",
+  "question": "Is the employer a large, well-established corporation?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "social_mission",
+  "question": "Is the employer's platform focused on a charitable or social-good cause?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "llm_work",
+  "question": "Does the role involve building with large language models?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "ai_agents",
+  "question": "Does the role involve building AI agents?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "rag_retrieval",
+  "question": "Does the role involve retrieval pipelines such as RAG?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "model_training",
+  "question": "Does the role involve training machine learning models?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "computer_vision",
+  "question": "Does the role involve computer vision?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "voice_or_multimodal",
+  "question": "Does the role involve audio or multimodal AI?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "data_analysis",
+  "question": "Is analyzing datasets a stated part of the work?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "backend_work",
+  "question": "Does the role involve backend or API development?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "frontend_work",
+  "question": "Does the role involve frontend user interface development?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "cloud_devops",
+  "question": "Does the role involve cloud or DevOps tooling?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "research_focus",
+  "question": "Is research an explicit part of the role?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "production_shipping",
+  "question": "Does the role involve deploying work into production?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "testing_debugging",
+  "question": "Does the role involve software testing or debugging?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "llm_evaluation",
+  "question": "Does the role involve evaluating LLM or agent output quality?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "enterprise_integration",
+  "question": "Does the role involve integrating with enterprise business systems?",
+  "source": "bank",
+  "meta": {}
+ },
+ {
+  "id": "pytorch_tensorflow",
+  "question": "Does the listing mention a deep learning framework such as PyTorch?",
+  "source": "bank",
+  "meta": {}
+ }
+]

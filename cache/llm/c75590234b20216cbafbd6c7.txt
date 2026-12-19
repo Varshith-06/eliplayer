@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "A remote AI/ML internship in India centred on agents, RAG and LLMs fits her skills well, with API work only a supporting part, though it names no social-impact domain."}

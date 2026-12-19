@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0"], "interest": 4, "why": "A Bengaluru AI/ML internship focused on generative AI and RAG fits well, but the listing describes Codemonk as a product engineering and IT services firm."}

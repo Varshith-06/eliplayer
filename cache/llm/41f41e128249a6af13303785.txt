@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": ["D1"], "interest": 2, "why": "It's a remote AI/ML internship but pay isn't listed, it's explicitly 'WFH & Part Time', and the work is generic applied ML rather than research."}

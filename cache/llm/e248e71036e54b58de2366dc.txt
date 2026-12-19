@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "It is an AI engineering internship in Bengaluru centred on autonomous agents and GenAI with a public-safety angle, but it is listed as on-site."}

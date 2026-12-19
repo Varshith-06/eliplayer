@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's on-site in Mumbai rather than Hyderabad or remote and pay isn't listed, though the RAG and model evaluation work at a digital solutions tech company fits their background."}

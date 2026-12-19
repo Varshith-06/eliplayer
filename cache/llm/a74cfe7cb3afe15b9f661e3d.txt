@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0"], "interest": 2, "why": "It's a remote AI-tinged internship, but the core duties are building software features and maintaining databases with Python, MySQL and HTML, with AI (AIML) only a side contribution, at modest pay and with no social-impact angle."}

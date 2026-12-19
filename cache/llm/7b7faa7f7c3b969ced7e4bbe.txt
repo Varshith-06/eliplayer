@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D1"], "interest": 3, "why": "The core AI/ML work (RAG, computer vision, anomaly models) fits well, but it is an on-site role in Malacca, Malaysia, which is neither in India nor remote, and it's in semiconductor manufacturing rather than a social-impact domain."}

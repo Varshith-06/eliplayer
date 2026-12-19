@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It is a Bengaluru AI/LLM backend internship at a company that describes itself as building products, matching her Python and RAG experience, though the focus is partly general FastAPI backend work and the pay is modest."}

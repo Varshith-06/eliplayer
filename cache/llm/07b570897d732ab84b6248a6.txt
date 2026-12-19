@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D1"], "interest": 3, "why": "It is an on-site internship in Malacca, Malaysia, so it is neither in India nor remote, though its GenAI and agent-building work is AI-centred enough not to clearly breach D0."}

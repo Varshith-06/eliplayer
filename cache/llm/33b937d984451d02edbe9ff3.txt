@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "It is on-site in Navi Mumbai rather than Bengaluru or remote, but the LLM and RAG work fits well, and 'AI-native software engineering and business automation company' does not clearly show it is a services firm."}

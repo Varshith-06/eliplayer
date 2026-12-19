@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dealbreakers, not weights</title>
+<meta name="claude:search" content="A one-page report on a job-matching layer that treats dealbreakers as hard gates instead of weights and learns them per person from saves and rejections. It walks through cases where a live job-matching product fails, the underlying problem, the proposed fix and the measured results, with simple bar charts. Similar to a project one-pager or research summary.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#000,#f2f2f2);--grey:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e4e4e4,#2a2a2a);--track:light-dark(#f1f1f1,#1c1c1c);--red:#e4002b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px);border-top:6px solid var(--ink)}
+.wrap{max-width:1100px;margin:0 auto}
+h1,h2{font-stretch:112%;font-weight:800;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(34px,5.4vw,56px);max-width:17ch}
+h2{font-size:clamp(26px,3.4vw,36px)}
+h3{font-size:19px;margin:0 0 6px;line-height:1.25}
+p{max-width:62ch;margin:0 0 1em}
+.lede{font-size:clamp(18px,2vw,21px);color:var(--grey)}
+.step{display:block;color:var(--red);font-weight:700;font-size:15px;margin-bottom:6px}
+.top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
+.big{display:flex;gap:40px;flex-wrap:wrap}
+.big div{font-size:15px;color:var(--grey)}
+.big b{display:block;font-stretch:112%;font-weight:800;font-size:clamp(44px,6vw,68px);line-height:1;color:var(--ink)}
+.big b span{color:var(--red)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:820px){.cols,.two{grid-template-columns:minmax(0,1fr)}}
+.cols>div{border-top:2px solid var(--ink);padding-top:12px}
+.cols p{font-size:16px;color:var(--grey);margin:0 0 .6em}
+.cols p b{color:var(--ink);font-weight:600}
+.num{display:block;font-stretch:112%;font-weight:800;font-size:34px;line-height:1;color:var(--red);margin-bottom:8px}
+.formula{font-stretch:112%;font-weight:700;font-size:clamp(18px,2.6vw,26px);margin:4px 0 0;overflow-wrap:anywhere}
+.formula span{color:var(--red)}
+.fix{font-size:14px;color:var(--ink);border-left:3px solid var(--red);padding-left:10px}
+.chart{display:grid;gap:22px;max-width:780px;margin-top:20px}
+.row h3{font-size:16px;margin:0 0 6px;font-weight:700}
+.row h3 small{font-weight:400;color:var(--grey)}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.2em;align-items:center;gap:10px;font-size:15px;margin:4px 0}
+.bar i{display:block;height:20px;background:var(--track)}
+.bar i s{display:block;height:100%;background:var(--grey)}
+.bar.ours i s{background:var(--red)}
+.bar em{font-style:normal;font-weight:700;text-align:right}
+.note{font-size:14px;color:var(--grey);margin-top:6px}
+.callout{font-size:clamp(19px,2.2vw,23px);font-weight:600;max-width:42ch;margin-top:28px}
+ul.plain{margin:0;padding-left:1.1em;max-width:62ch;color:var(--grey)}
+ul.plain li{margin:.3em 0}
+h2.sub{font-size:22px;margin-top:1.6em}
+code{font-size:15px;background:var(--track);padding:2px 6px}
+footer{padding:28px max(5vw,16px);color:var(--grey);font-size:15px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<section class="band">
+ <div class="wrap top">
+  <div>
+   <h1>A "Strong fit" shouldn't outweigh a dealbreaker</h1>
+   <p class="lede">A small layer on top of Elip's matching. It learns each person's dealbreakers from their saves and passes, and won't let a high relevance score override them. Tested live on Elip's own listings.</p>
+  </div>
+  <div class="big">
+   <div><b>22<span>/</span>22</b>next-round picks with no dealbreaker, with the layer</div>
+   <div><b>14<span>/</span>22</b>Elip</div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <span class="step">1 · Where Elip fails</span>
+  <h2>Three cases from live tests</h2>
+  <div class="cols">
+   <div><span class="num">₹10k</span><h3>Stated requirements get outweighed</h3><p>Asked for a stipend of at least ₹30k. Got a ₹10k job labelled "Strong fit". After two passes marked "Pay is too low", the next round still had three more under ₹30k.</p></div>
+   <div><span class="num">4/4</span><h3>Unstated dealbreakers are never learned</h3><p>Passed on 8 jobs with "Remote or on-site setup doesn't work". All 4 picks in the next round were on-site.</p></div>
+   <div><span class="num">6/10</span><h3>Picks drift from what people liked</h3><p>Saved 7 AI/ML roles, asked for more like them. The next round drifted into generic software jobs: only 6 of 10 were worth saving.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <span class="step">2 · The problem</span>
+  <h2>Two root causes</h2>
+  <div class="cols two">
+   <div><h3>Scores are added, so they compensate</h3><p>A strong skills match can make up for a broken pay floor or a commute someone will never accept. That's how a ₹10k job ends up as a "Strong fit".</p></div>
+   <div><h3>Saves and passes don't feed back</h3><p>Elip's chat can't see them. Asked for "more like the ones I saved", it asked for the job names. Pass reasons didn't change the next round.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <span class="step">3 · The solution</span>
+  <h2>Multiply, don't add, and learn from every click</h2>
+  <p>Elip's search and relevance score stay as they are. The layer re-ranks the shortlist per person:</p>
+  <p class="formula">score = how much they'll like it <span>×</span> stated requirements <span>×</span> learned dealbreakers</p>
+  <div class="cols">
+   <div><h3>Stated requirements are hard</h3><p>Failing one gives zero. A listing that doesn't say gives half, never a pass. No match can buy it back.</p><p class="fix">Fixes case 1</p></div>
+   <div><h3>Unstated dealbreakers are learned</h3><p>Rejections are explained by competing hypotheses ("on-site", "low pay"…), weighed by how often people treat each as a dealbreaker. The likeliest become hard gates.</p><p class="fix">Fixes case 2</p></div>
+   <div><h3>Preferences come from saves</h3><p>Jobs are described by plain-English yes/no questions. Saves and passes teach what each person likes. New questions are proposed when nothing explains a rejection.</p><p class="fix">Fixes case 3</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <span class="step">4 · Results</span>
+  <h2>Same feedback, better next round</h2>
+  <p>Both got the same first-round jobs and the same saves and passes. Elip also got a reason for every pass; the layer didn't.</p>
+  <div class="chart" id="chart" aria-label="Next-round picks with no dealbreaker, per persona"></div>
+
+  <h2 class="sub">How much is the gating itself?</h2>
+  <p>Same features and feedback, with and without gates, over 12 random first rounds per persona.</p>
+  <div class="chart" id="gains"></div>
+  <p class="callout">Learning from feedback is most of the win: even a plain weighted sum beat Elip. Gates add more wherever a high relevance score pulls a dealbreaker job up, so they belong on top of Elip's score.</p>
+
+  <h2 class="sub">How it was tested</h2>
+  <ul class="plain">
+   <li>90 real listings, all shown by Elip. Three simulated job seekers, each with a stated request and hidden dealbreakers.</li>
+   <li>An LLM judge plays each person and saves or passes. Only the judge sees the hidden profile.</li>
+  </ul>
+  <h2 class="sub">Limits</h2>
+  <ul class="plain">
+   <li>Small: 3 personas, one live feedback round each.</li>
+   <li>The layer re-ranks a 90-job pool; Elip searches its full index.</li>
+   <li>On one hidden dealbreaker (services firms), Elip also got it right. Tie.</li>
+  </ul>
+ </div>
+</section>
+
+<footer>Code, data and cached LLM calls are in the accompanying zip. Re-run with <code>python -m eval.run</code>.</footer>
+
+<script>
+{
+ const bar=(label,v,max,txt,cls)=>`<div class="bar ${cls}"><span>${label}</span><i><s style="width:${(v/max*100).toFixed(0)}%"></s></i><em>${txt}</em></div>`;
+ const personas=[
+  {name:"Rohan",note:"stated stipend ≥ ₹30k",them:4,us:8,n:8},
+  {name:"Meera",note:"never said she needs remote",them:0,us:4,n:4},
+  {name:"Ananya",note:"saved AI/ML roles",them:10,us:10,n:10,save:[6,9]}
+ ];
+ document.getElementById('chart').innerHTML=personas.map(p=>
+  `<div class="row"><h3>${p.name} <small>· ${p.note}</small></h3>${bar('Elip',p.them,p.n,p.them+'/'+p.n,'')}${bar('With layer',p.us,p.n,p.us+'/'+p.n,'ours')}${p.save?`<p class="note">No dealbreakers either way. Worth saving: Elip ${p.save[0]}/10, with layer ${p.save[1]}/10.</p>`:''}</div>`).join('')
+  +`<p class="note">Next-round picks with no dealbreaker, judged against each person's full profile.</p>`;
+
+ const gains=[
+  {t:"Meera: dealbreaker-free picks in top 8",a:6.0,b:7.1,max:8,f:v=>v.toFixed(1)},
+  {t:"Rohan: chance a clean job ranks above a tempting bad one",a:0.91,b:0.93,max:1,f:v=>v.toFixed(2)},
+  {t:"Ananya: chance a clean job ranks above a tempting bad one",a:0.81,b:0.85,max:1,f:v=>v.toFixed(2)}
+ ];
+ document.getElementById('gains').innerHTML=gains.map(x=>
+  `<div class="row"><h3>${x.t}</h3>${bar('Weighted sum',x.a,x.max,x.f(x.a),'')}${bar('With gates',x.b,x.max,x.f(x.b),'ours')}</div>`).join('');
+}
+</script>
+</body>
+</html>

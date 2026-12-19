@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It is on-site in Bengaluru, not Hyderabad or remote (pay is also unlisted), and although Motorola Solutions is a tech company, the work is mostly building GenAI agents and prototypes rather than research."}

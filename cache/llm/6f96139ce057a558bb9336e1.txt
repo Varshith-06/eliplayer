@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "The LLM and agentic AI work with FastAPI fits her well, but it is on-site in Delhi rather than in Bengaluru or remote, with some full-stack React work mixed in."}

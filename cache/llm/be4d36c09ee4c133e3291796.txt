@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It is a remote, ML-centred internship with NLP and deep learning work that fits their Python/ML background, but the managed cloud hosting domain has no social-impact angle and no LLM/RAG focus is mentioned."}

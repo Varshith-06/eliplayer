@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's on-site in Bengaluru rather than Hyderabad or remote, pay isn't listed, and the work is app building and deployment rather than research, though the LLM/Python skills fit."}

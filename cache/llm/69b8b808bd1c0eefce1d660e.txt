@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0", "D1"], "interest": 2, "why": "It is a general software engineering internship focused on distributed systems and cloud services rather than the AI engineer role requested, and it is on-site in Hyderabad."}

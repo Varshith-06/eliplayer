@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0", "D1"], "interest": 2, "why": "It is an on-site general software development internship (Python, Node.js, React or C++) with no ML/AI work stated, so it isn't an AI engineer role, though the digital pathology healthcare domain is appealing."}

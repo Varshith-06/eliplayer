@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It is a Bengaluru AI/ML internship, but the work is basic classical ML and data analysis with no LLM, RAG or agent work, and IQVIA's mix of research services and intelligence products doesn't clearly make it a services firm under D0 from this listing."}

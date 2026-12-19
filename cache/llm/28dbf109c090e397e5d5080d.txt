@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It is a remote Bengaluru engineering internship at Give, a donation platform building its own product, but the work is mostly backend and infrastructure, with AI experimentation only a nice-to-have, despite the AI/ML ask."}

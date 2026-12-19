@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It's a remote ML internship in India that isn't clearly a services or edtech firm, but the work is generic data prep and model evaluation with no LLM, RAG or agent focus."}

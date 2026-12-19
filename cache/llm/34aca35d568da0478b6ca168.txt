@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It is a Bengaluru internship at Target, a retailer with its own products, but the work is generic tech operations and automation with no mention of AI/ML, LLMs or RAG; I read the \"AI/ML\" requirement as loosely met by the listing's category, though the role itself shows no AI/ML content."}

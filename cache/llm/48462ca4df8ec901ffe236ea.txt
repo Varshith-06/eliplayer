@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It is a hybrid ML internship in Bengaluru centred on computer vision modelling with Python and PyTorch, though it focuses on anti-counterfeiting rather than LLM/RAG or a social-impact domain."}

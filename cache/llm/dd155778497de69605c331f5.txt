@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "It is a core AI agent and LLM systems internship in Bengaluru that fits her skills well, but it requires full-time on-site work, and it has no stated social-impact focus."}

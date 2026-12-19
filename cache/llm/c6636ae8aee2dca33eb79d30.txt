@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "A remote AI internship in India centred on LangGraph agents, RAG and LLM evaluation in digital health matches their skills and social-impact interest, with only some backend/API work and architecture duties on the side."}

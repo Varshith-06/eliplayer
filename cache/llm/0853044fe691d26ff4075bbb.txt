@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It is a remote AI/ML internship, but the work is basic classical ML and data analysis with no LLM or RAG work, and the listing doesn't clearly show SDM Technology to be a services or training firm."}

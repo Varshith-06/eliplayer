@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It is on-site in Bengaluru, not Hyderabad or remote, though its LangGraph, MCP and LLM evaluation work for a tech product company fits their background well."}

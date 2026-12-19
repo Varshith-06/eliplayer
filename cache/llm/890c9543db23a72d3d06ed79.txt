@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 4, "why": "The role is on-site in Delhi rather than Bengaluru or remote, and the employer is a political consulting firm, though the LLM voice-agent work itself is very appealing."}

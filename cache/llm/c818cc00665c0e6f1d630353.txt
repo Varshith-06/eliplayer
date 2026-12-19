@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "The GenAI/LLM work fits well, but it is on-site in Pune rather than Bengaluru or remote, and Crisil's ratings and analytics business isn't clearly a services firm under the dealbreaker."}

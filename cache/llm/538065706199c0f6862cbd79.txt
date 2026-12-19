@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D1"], "interest": 2, "why": "It's a cloud infrastructure and DevOps internship for AI inference services rather than an AI engineering role, and it's fully on-site in Bengaluru."}

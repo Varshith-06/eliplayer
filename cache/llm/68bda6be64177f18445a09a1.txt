@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "It's a Bengaluru AI internship building LLM-powered finance agents at what appears to be a product company, matching her Python, LLM and backend experience."}

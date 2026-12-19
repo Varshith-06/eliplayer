@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0", "D1"], "interest": 2, "why": "It's a Bengaluru internship, but it's an on-site backend/AWS engineering role where AI is only a supporting feature, not an AI engineer position."}

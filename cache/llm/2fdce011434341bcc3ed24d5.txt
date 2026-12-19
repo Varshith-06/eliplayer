@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It is a remote AI engineering internship centred on training and evaluating speech and NLP models, which fits their Python and ML background, though it has no clear social-impact domain and pay isn't listed."}

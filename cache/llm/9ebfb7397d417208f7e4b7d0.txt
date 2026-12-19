@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 3, "why": "It's on-site in Bengaluru (not Hyderabad or remote) with no pay listed, and State Street is a financial services firm rather than a tech-first company, though the RAG and AI agent work has some appeal despite being application building rather than research."}

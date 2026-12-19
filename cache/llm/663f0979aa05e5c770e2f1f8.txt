@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0", "D1"], "interest": 2, "why": "It is an on-site Mumbai internship in generic software development and testing with no ML/AI work or social-impact angle; \"any city in India\" is met, but the AI engineer focus is only loosely matched by the listing's software intern role."}

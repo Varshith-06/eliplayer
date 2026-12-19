@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0"], "interest": 3, "why": "It is a remote AI internship in India that matches the candidate's Python and LLM/RAG skills, but it is mainly full-stack CRM app development with React and HTML/CSS, with AI as an integration piece."}

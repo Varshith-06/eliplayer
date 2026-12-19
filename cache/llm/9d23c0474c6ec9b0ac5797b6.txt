@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0"], "interest": 3, "why": "It is a remote ML internship, but the listing says the employer is an IT services and solutions company, and the work is mostly general ML and data analysis with some NLP and no LLM, RAG or agent focus."}

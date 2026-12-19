@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It's a remote India internship centred on adaptive algorithms and model efficiency, which is core ML work, though it has no healthcare or education angle."}

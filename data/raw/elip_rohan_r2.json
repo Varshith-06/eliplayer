@@ -1,0 +1,241 @@
+[
+ {
+  "company": "Salesforce",
+  "location": "Hyderabad",
+  "elip_fit": "Strong fit",
+  "title": "Summer 2027 Intern - Software Engineer",
+  "description": "Works as a software engineering intern at a company delivering enterprise cloud computing. Builds and tests software for distributed systems and cloud services, contributing to software releases and production monitoring. Applies Java, C++, and Python, with knowledge of SQL.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Cloud software work draws on your Python skills.",
+  "duties": [
+   "Build and test distributed software",
+   "Contribute to cloud service releases",
+   "Monitor production systems"
+  ],
+  "screens": [],
+  "perks": [
+   "Job shadowing and mentorship",
+   "Talent development courses",
+   "Global employee collaboration"
+  ],
+  "skills": [
+   "Python",
+   "Java",
+   "C++",
+   "SQL"
+  ]
+ },
+ {
+  "company": "techolution",
+  "location": "India",
+  "elip_fit": "Good fit",
+  "title": "AI Python Full Stack Intern",
+  "description": "Builds AI full-stack applications for a technology services company focused on enterprise automation. Develops Python backend services and React interfaces, and integrates LLM and RAG capabilities into Sales CRM solutions. Applies HTML and CSS to create responsive web pages.",
+  "pay": "Not listed",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "RAG-based Sales CRM work draws on your Python skills.",
+  "duties": [
+   "Develop Python AI backend services",
+   "Build React user interfaces",
+   "Support RAG-based AI solutions"
+  ],
+  "screens": [
+   "Python backend proficiency",
+   "React understanding",
+   "LLM integration experience"
+  ],
+  "perks": [
+   "Remote opportunity",
+   "Full-time employment"
+  ],
+  "skills": [
+   "Python",
+   "React",
+   "LLM Integrations",
+   "HTML & CSS"
+  ]
+ },
+ {
+  "company": "Invsto",
+  "location": "Remote (India)",
+  "elip_fit": "Worth a look",
+  "title": "Quant Sciences - Trading Intern (Rolling/Please read JD)",
+  "description": "Quantitative trading intern at a financial services product company. Applies trading and investing knowledge to write Python trading strategies and conduct algorithmic research across markets, using statistical analysis and Machine Learning. Builds backend APIs and systems with FastAPI and Postgres.",
+  "pay": "Not listed",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Trading strategies and ML research draw on your Python skills.",
+  "duties": [
+   "Join Quantitative Trading and Sciences team",
+   "Develop trading strategies and conduct algorithmic research",
+   "Collaborate across company teams"
+  ],
+  "screens": [
+   "Trading and investing experience",
+   "Python and ML experience",
+   "Team fit"
+  ],
+  "perks": [],
+  "skills": [
+   "Python",
+   "Machine Learning",
+   "FastAPI",
+   "Postgres"
+  ]
+ },
+ {
+  "company": "TheRightDoctors",
+  "location": "Hyderabad",
+  "elip_fit": "Worth a look",
+  "title": "AWS Engineer - Internship (WFH)",
+  "description": "Builds AI systems for a digital health product startup. Designs multi-agent LLM workflows, document evaluation and routing, and long-document RAG pipelines using LangGraph, Python, and ChromaDB. Applies LLM evaluation and Node.js to expose local inference through streaming APIs.",
+  "pay": "?10k a month",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Long-document RAG pipelines draw on your Python skills.",
+  "duties": [
+   "Design multi-agent LangGraph workflows",
+   "Build document processing pipelines",
+   "Develop long-document RAG pipelines"
+  ],
+  "screens": [
+   "Work from home availability",
+   "Start between 12th Dec",
+   "Architecture and schema decisions"
+  ],
+  "perks": [],
+  "skills": [
+   "Python",
+   "FastAPI",
+   "RAG",
+   "LangGraph"
+  ]
+ },
+ {
+  "company": "ExamDuo.ai",
+  "location": "India",
+  "elip_fit": "Fair fit",
+  "title": "Software Developer Intern - Django Backend",
+  "description": "Backend developer intern for a company building a gamified learning and test-prep platform for students. Builds production APIs and backend systems for payments, databases, and background jobs, applying SQL, Django, and API integrations. Uses Redis and AWS to support scaling and infrastructure.",
+  "pay": "?20k a month",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Production APIs and payments draw on your Django skills.",
+  "duties": [
+   "Build production APIs and databases",
+   "Support payments and background jobs",
+   "Solve queries, integrations, caching, infrastructure"
+  ],
+  "screens": [
+   "Final-year student or graduate",
+   "Production backend experience",
+   "SQL, indexing, normalization",
+   "(nice) Django experience",
+   "(nice) Redis, Celery, Kafka",
+   "(nice) AWS, Docker, Kubernetes"
+  ],
+  "perks": [
+   "?20,000 monthly stipend",
+   "Remote location",
+   "Full-time offers for top performers"
+  ],
+  "skills": [
+   "Django",
+   "AWS",
+   "Docker",
+   "Kubernetes"
+  ]
+ },
+ {
+  "company": "Pregrad",
+  "location": "Delhi",
+  "elip_fit": "Good fit",
+  "title": "Artificial Intelligence (AI) - Internship (WFH)",
+  "description": "Works as an AI intern at an EdTech platform offering intensive upskilling programs. Prepares datasets, explores patterns, implements and evaluates machine learning models, and runs deep learning experiments using Data Science, Machine Learning, and Deep Learning. Applies Python and Data Structures to build readable, reproducible code.",
+  "pay": "?10k a month",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Dataset experiments and model evaluation draw on your Python.",
+  "duties": [
+   "Prepare and clean datasets",
+   "Implement and evaluate models",
+   "Run deep learning experiments"
+  ],
+  "screens": [
+   "Work from home availability",
+   "Two-month availability",
+   "Relevant skills and interests"
+  ],
+  "perks": [],
+  "skills": [
+   "Machine Learning",
+   "Python",
+   "Data Structures",
+   "Deep Learning"
+  ]
+ },
+ {
+  "company": "PCB Apps",
+  "location": "Hyderabad",
+  "elip_fit": "Strong fit",
+  "title": "Technology Interns/Trainees(5)",
+  "description": "Builds AI product capabilities for an enterprise software company. Develops software components, APIs and AI-enabled workflows, experimenting with LLMs, AI agents and RAG while supporting data ingestion and validation. Applies Python and software development fundamentals to prototype and test AI products.",
+  "pay": "Not listed",
+  "work": "On-site",
+  "type": "Internship",
+  "elip_take": "Enterprise AI workflows draw on your Python and RAG skills.",
+  "duties": [
+   "Develop AI software components and APIs",
+   "Test AI-enabled workflows and prototypes",
+   "Assist with data ingestion and validation"
+  ],
+  "screens": [
+   "Computer Science or related degree",
+   "Python programming fundamentals",
+   "Data structures and algorithms"
+  ],
+  "perks": [],
+  "skills": [
+   "Python",
+   "RAG",
+   "LLMs",
+   "Data structures"
+  ]
+ },
+ {
+  "company": "vaiu.ai",
+  "location": "Bengaluru",
+  "elip_fit": "Fair fit",
+  "title": "AI Engineer - Internship",
+  "description": "Builds AI systems at a technology company developing voice agents and an intelligent automation platform. Trains and evaluates speech, NLP, and conversational AI models using Deep Learning, PyTorch, and Python. Applies Machine Learning and Git to research experiments and model fine-tuning.",
+  "pay": "Not listed",
+  "work": "Remote",
+  "type": "Internship",
+  "elip_take": "Voice-agent models draw on your PyTorch and NLP work.",
+  "duties": [
+   "Train and evaluate deep learning models",
+   "Reproduce research papers",
+   "Build training and evaluation pipelines"
+  ],
+  "screens": [
+   "Deep Learning foundation",
+   "Machine Learning foundation",
+   "(nice) LiveKit experience",
+   "(nice) MLOps experience"
+  ],
+  "perks": [
+   "Two-month probationary period",
+   "Performance-based full-time conversion",
+   "Industry-standard stipend"
+  ],
+  "skills": [
+   "Deep Learning",
+   "Machine Learning",
+   "PyTorch",
+   "Python"
+  ]
+ }
+]

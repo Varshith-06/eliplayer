@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0"], "interest": 4, "why": "The remote AI/ML internship with LLM and RAG work fits well, but the listing describes Techolution as a technology services company, which is a services firm."}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "A remote AI/ML internship centred on model training and evaluation fits well, though it is generic, lists no pay or social-impact domain, and doesn't draw on LLM/RAG experience."}

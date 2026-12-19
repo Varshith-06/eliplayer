@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 4, "why": "It is a remote ML/NLP internship with experimentation work at an AI learning platform, which fits their background, but no pay is listed, so the 30k minimum can't be checked."}

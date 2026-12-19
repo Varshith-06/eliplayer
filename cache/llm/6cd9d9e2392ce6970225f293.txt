@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It's a Bengaluru internship at NoBroker, a product company, but it's generic web and internal-tools development with no AI/ML, LLM or RAG work mentioned, despite her asking for an AI/ML internship."}

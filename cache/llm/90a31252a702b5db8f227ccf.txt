@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 2, "why": "Remote data science internship fits, but pay isn't listed and the work is operational EDA and visualization at a healthcare tech and delivery company, not the ML research he prefers."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's an on-site software engineering internship in Hyderabad at a tech-first company, but it is not an ML or data science role, the stipend isn't listed, and the work is distributed systems and production monitoring rather than research."}

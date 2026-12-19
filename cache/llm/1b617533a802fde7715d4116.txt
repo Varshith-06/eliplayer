@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 2, "why": "It is on-site in Ahmedabad rather than Hyderabad or remote, and the company is a digital marketing services firm, with app-building work rather than research."}

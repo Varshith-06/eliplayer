@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It is a hybrid AI internship in Hyderabad centred on LLMs, agentic AI and model evaluation in Python, matching their background, though it has no social-impact domain and pay isn't listed."}

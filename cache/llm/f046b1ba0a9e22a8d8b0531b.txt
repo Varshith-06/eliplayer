@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It's a remote India internship using Python and ML, but the core is quantitative trading research needing trading experience, with backend APIs as a side part and no social-impact angle."}

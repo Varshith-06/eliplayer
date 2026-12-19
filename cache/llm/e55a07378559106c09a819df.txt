@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It's a remote AI internship in higher education with core RAG and agentic pipeline work, though the full-stack and API duties dilute the AI focus without clearly making AI a side component."}

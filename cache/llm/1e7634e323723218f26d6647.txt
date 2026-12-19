@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "Thales builds its own products and the internship is in Bengaluru, but it is general software work in aerospace and cybersecurity with no AI/ML, LLM or RAG component."}

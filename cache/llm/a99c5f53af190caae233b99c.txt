@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 3, "why": "The remote AI/ML internship fits their Python, LLM and RAG background, but pay isn't listed and the work is mostly building application features, with only some model evaluation."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 5, "why": "It is an AI internship focused on LLMs and agentic AI at a cybersecurity product company, but it is on-site in Hyderabad rather than Bengaluru or remote."}

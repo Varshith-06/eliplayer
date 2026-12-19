@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It is a remote AI internship in India whose core work is speech/NLP model benchmarking and pipelines in Python and PyTorch, though it has no clear social-impact focus and leans toward audio rather than LLM/RAG."}

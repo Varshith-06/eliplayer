@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 3, "why": "It is a core ML/GenAI internship in Mumbai that matches her skills, but it is on-site and shows no social-impact focus."}

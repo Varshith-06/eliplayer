@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It's a Bengaluru internship at SambaNova, a product company building an AI inference platform, but the work is mostly cloud infrastructure and DevOps (Kubernetes, Terraform) rather than building LLM, agent or RAG applications."}

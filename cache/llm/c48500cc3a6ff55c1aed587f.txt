@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 3, "why": "It is a core AI/ML internship in India, but it requires full-time in-office work in Gurgaon, and the beverage-industry process automation has no social-impact angle."}

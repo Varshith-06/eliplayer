@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It's on-site in Bengaluru at ₹13–15k, failing both the location and ₹30k stipend requirements, though the GenAI/RAG work at a tech firm fits their skills but leans toward app building rather than research."}

@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 3, "why": "The Hyderabad location and LLM/RAG/AI work at an enterprise software company fit well, but pay isn't listed and the role leans toward building features and APIs more than research."}

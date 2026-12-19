@@ -1,0 +1,1 @@
+{"d_located_south_india": {"yes_db": 0.02, "no_db": 0.07}, "d_full_time_conversion": {"yes_db": 0.005, "no_db": 0.08}, "d_structured_mentorship": {"yes_db": 0.003, "no_db": 0.04}, "d_named_product_domain": {"yes_db": 0.01, "no_db": 0.01}}

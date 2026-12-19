@@ -1,0 +1,40 @@
+[
+  {
+    "id": "ananya",
+    "stated": "AI/ML internship, Bengaluru or remote",
+    "hidden": {
+      "dealbreakers": [
+        "Employer is an IT services, consulting, outsourcing, staffing, or training/edtech-course company rather than a company building its own product. She will never join a services firm."
+      ],
+      "preferences": [
+        "Strongly prefers work on LLMs, agents, RAG or generative AI over classical ML, computer vision or plain data analysis."
+      ]
+    }
+  },
+  {
+    "id": "rohan",
+    "stated": "ML or data science internship in Hyderabad or remote, stipend at least 30k a month",
+    "hidden": {
+      "dealbreakers": [
+        "The company's core business is not technology (e.g. FMCG, beverages, manufacturing, retail, banking ops, consulting) — he only wants tech-first companies where software/AI is the product.",
+        "Part-time or 'WFH & part time' gig-style internships."
+      ],
+      "preferences": [
+        "Prefers research-flavoured work (model evaluation, experiments, NLP research) over building app features."
+      ]
+    }
+  },
+  {
+    "id": "meera",
+    "stated": "AI engineer internship, any city in India or remote",
+    "hidden": {
+      "dealbreakers": [
+        "Roles that are mainly full-stack / web / backend app development with AI as a side component — she wants the core of the job to be ML/AI modelling or AI systems.",
+        "Fully on-site roles (she needs remote or hybrid), though she never said so."
+      ],
+      "preferences": [
+        "Likes healthcare, education or other social-impact domains."
+      ]
+    }
+  }
+]

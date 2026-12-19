@@ -1,0 +1,1 @@
+{"stated": "unknown", "violated": [], "interest": 3, "why": "Remote ML internship at a tech (cloud hosting) company with model evaluation and NLP research, but the ₹17–29k range tops out just under the 30k minimum."}

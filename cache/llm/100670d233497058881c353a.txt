@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "The core work is generative AI, RAG and deep learning, which matches the background well, but the role is on-site in Bengaluru and shows no social-impact domain."}

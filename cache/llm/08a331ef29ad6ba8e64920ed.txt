@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 4, "why": "The role is on-site in Gurgaon, neither Bengaluru nor remote, though its LLM, RAG and AI-agent work at an apparent product company suits her well."}

@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "A remote AI/ML internship in India centred on LLMs, RAG and agents matches her skills and preferences, and nothing clearly shows Pradrix is a services or training firm."}

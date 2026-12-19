@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It is on-site in Gurgaon at 15-20k, missing both the location and stipend requirements, though the AI agent, LLM and RAG work suits his skills (it is applied building rather than research, and the core product appears to be AI automation)."}

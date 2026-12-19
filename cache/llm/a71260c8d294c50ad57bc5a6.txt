@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 3, "why": "It's on-site in Nagpur at a technology consulting firm, though the RAG and Python work is appealing despite the heavy React and full-stack share."}

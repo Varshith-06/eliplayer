@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 2, "why": "It's an on-site Delhi role (not Hyderabad or remote) with no listed pay, at a healthcare company, doing mostly full-stack app building rather than research."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 2, "why": "It's on-site in Nagpur (not Hyderabad or remote), at a technology consulting and supply chain solutions company, and the work is mostly app-building rather than research."}

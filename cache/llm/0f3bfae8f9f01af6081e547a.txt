@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "Remote AI internship paying ₹30–40k matches the stated needs at an ad-tech firm where software is central, but the work is mostly building agents and connectors, with only some evaluation rather than research."}

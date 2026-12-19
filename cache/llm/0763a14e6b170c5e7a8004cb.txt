@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 3, "why": "It is an ML-core internship in Delhi that meets the stated ask, but it is explicitly on-site, and its robotics perception focus only partly matches an LLM/RAG and backend background, with no social-impact angle."}

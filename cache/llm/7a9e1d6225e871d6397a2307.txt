@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It is a remote AI engineer internship in India centred on ML models, chatbots and recommendation systems with a good Python/ML fit, though API integration is part of it and there is no social-impact domain or listed pay."}

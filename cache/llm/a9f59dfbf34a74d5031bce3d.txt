@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "The AI agent work matches her LLM/agent preference, but it is on-site in Gurgaon rather than Bengaluru or remote, the description is thin with no pay listed, and nothing clearly shows the business group is a services firm."}

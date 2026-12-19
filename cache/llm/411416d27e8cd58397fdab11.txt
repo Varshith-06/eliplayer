@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "The internship is on-site in Hyderabad rather than Bengaluru or remote, and it centres on DevOps and platform tooling (with a 1-3 years experience screen) rather than LLM or agent work."}

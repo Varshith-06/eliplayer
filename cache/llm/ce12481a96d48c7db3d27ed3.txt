@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "A Bengaluru AI/ML internship at State Street, a financial services company rather than a services or training firm, with generative AI, agent and chatbot work, though mixed with automation, MLOps and cybersecurity tasks."}

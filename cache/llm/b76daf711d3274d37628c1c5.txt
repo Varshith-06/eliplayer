@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It's a remote ML internship with some model evaluation and research, but the ₹12-24k pay is below the 30k minimum."}

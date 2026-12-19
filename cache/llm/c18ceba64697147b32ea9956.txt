@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 2, "why": "It's remote ML work, but the 25-30k pay doesn't guarantee my 30k minimum, it's at an IT services and consulting firm rather than a product company, and the work isn't research-focused."}

@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It's on-site in Delhi NCR rather than Hyderabad or remote (though the ₹30k pay meets the minimum), and it's mostly full-stack app building with little research, despite the relevant LLM/RAG work at a tech-first AI startup."}

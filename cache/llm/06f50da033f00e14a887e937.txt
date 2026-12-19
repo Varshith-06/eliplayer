@@ -1,0 +1,1 @@
+[{"id": "is_internship", "question": "Is this position an internship?"}, {"id": "ml_or_data_science", "question": "Is the role in machine learning or data science?"}, {"id": "hyderabad_or_remote", "question": "Is the job located in Hyderabad or remote?"}, {"id": "stipend_at_least_30k", "question": "Is the stipend at least 30,000 per month?"}]

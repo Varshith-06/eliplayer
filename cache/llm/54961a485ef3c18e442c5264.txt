@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D0", "D1"], "interest": 2, "why": "It's an on-site Python/Django/REST backend internship in fintech with no ML or AI work, though it does use her Python and backend skills and is in an Indian city."}

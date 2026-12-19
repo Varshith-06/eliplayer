@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 1, "why": "It's an on-site Delhi role at a technology services company, with generic software testing and support duties and no LLM or GenAI work."}

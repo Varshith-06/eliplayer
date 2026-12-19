@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is an on-site Pune full-stack feature-building internship, not Hyderabad or remote and not ML/data science, with pay unlisted, though the company is tech-first and the role has some optional LLM/RAG/evals overlap."}

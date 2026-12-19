@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0", "D1"], "interest": 2, "why": "It is a full-stack software engineering internship (FastAPI, Django, React) with LLM and RAG work only as nice-to-haves, not an AI engineer role, and it is on-site in Pune."}

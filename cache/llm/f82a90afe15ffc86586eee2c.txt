@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It's on-site in Pune rather than Bengaluru or remote; Icertis is a product software company, and the GenAI/LLM work is appealing but mixed with a lot of React/.NET full-stack development."}

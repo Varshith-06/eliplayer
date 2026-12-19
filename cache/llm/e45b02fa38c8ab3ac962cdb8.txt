@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "The stipend of 23k is below the 30k minimum, though it is a remote ML internship with model evaluation and experiment work, and the company appears tech-focused and the role isn't marked part-time."}

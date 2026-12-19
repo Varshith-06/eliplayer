@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is on-site in Chennai, not Hyderabad or remote, and it is general feature-building software work at a semiconductor tech firm with no ML or data science focus."}

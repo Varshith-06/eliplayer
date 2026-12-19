@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 5, "why": "It's a remote ML internship in India focused on building ML/NLP models for an education platform, which matches her skills and social-impact preference."}

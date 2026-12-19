@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 4, "why": "It's a remote India data science internship in healthcare using Python and data analysis, though it leans toward EDA and visualization more than core AI engineering."}

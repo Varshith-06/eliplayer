@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 3, "why": "It is a Bengaluru internship shipping real code at an apparently ecommerce-focused company, but the work (catalogue automation, O2C, marketing, pricing) does not clearly involve LLMs or agents, and AI/ML is only implied."}

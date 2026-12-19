@@ -1,0 +1,1 @@
+{"stated": "no", "violated": ["D0"], "interest": 4, "why": "The role is in Hyderabad (hybrid), not Bengaluru or remote, and the employer is a cloud-native services company, though the LLM and agentic AI work is very appealing."}

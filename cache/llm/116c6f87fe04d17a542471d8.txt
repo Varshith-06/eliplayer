@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": [], "interest": 2, "why": "It is a Bengaluru internship at what appears to be a digital pathology product company, but the work is general software development with AI/ML only implied by the imaging context and no LLM, RAG or agent work."}

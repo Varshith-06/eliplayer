@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 2, "why": "It is on-site in Pune at ₹6–9k a month, failing both the location and stipend requirements, and it is mostly full-stack product engineering rather than research, though it involves some LLM work."}

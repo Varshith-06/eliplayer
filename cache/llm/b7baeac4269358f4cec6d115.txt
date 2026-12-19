@@ -1,0 +1,1 @@
+{"stated": "yes", "violated": ["D1"], "interest": 4, "why": "The core work is RAG, LLM apps and model evaluation, which fits her skills well, but it is on-site in Mumbai, pay isn't listed and there's no social-impact domain."}

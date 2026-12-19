@@ -1,0 +1,1 @@
+{"stated": "no", "violated": [], "interest": 3, "why": "It's an on-site Bengaluru software engineering internship, not ML/data science in Hyderabad or remote, though it's at a tech-first AI product company with some NLP work, mostly backend building."}
