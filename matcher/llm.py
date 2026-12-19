@@ -9,6 +9,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -27,12 +28,17 @@ def complete(prompt: str, model: str = DEFAULT_MODEL, timeout: int = 300) -> str
     path = CACHE_DIR / f"{_key(prompt, model)}.txt"
     if path.exists():
         return path.read_text(encoding="utf-8")
+    exe = shutil.which("claude")
+    if exe is None:
+        raise RuntimeError("`claude` CLI not found on PATH (needed only for uncached LLM calls)")
+    # No tools, no MCP servers: the model can only return text, so instructions
+    # hidden in a job listing can't make it do anything. Prompt goes via stdin.
     cmd = [
-        "claude", "-p", "--model", model, "--tools", "", "--strict-mcp-config",
+        exe, "-p", "--model", model, "--tools", "", "--strict-mcp-config",
         "--no-session-persistence", "--output-format", "json",
     ]
     proc = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
-                          encoding="utf-8", timeout=timeout, shell=(os.name == "nt"))
+                          encoding="utf-8", timeout=timeout)
     if proc.returncode != 0:
         raise RuntimeError(f"claude CLI failed: {proc.stderr[:500]}")
     out = json.loads(proc.stdout)

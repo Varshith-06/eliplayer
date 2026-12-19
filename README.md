@@ -79,7 +79,7 @@ I compared the same model with and without gates, over 12 random first rounds pe
 
 ## Run it
 
-Needs Python 3.10+ and `numpy`. All LLM responses are cached in `cache/`, so re-running the results is free and offline:
+Needs Python 3.10+ and `numpy` (`pip install -r requirements.txt`). All LLM responses are cached in `cache/`, so re-running the results is free and offline:
 
 ```
 python -m eval.run --rel 1.5                    # Elip head-to-head
